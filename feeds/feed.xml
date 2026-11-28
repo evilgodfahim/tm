@@ -4,10 +4,16 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 28 Nov 2026 11:10:01 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 28 Nov 2026 19:21:39 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 28 Nov 2026 11:10:01 GMT</pubDate>
+        <pubDate>Sat, 28 Nov 2026 19:21:39 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Thanksgiving in a Cost-of-Living Crisis]]></title>
+            <link>https://time.com/article/2026/11/28/thanksgiving-in-a-cost-of-living-crisis/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/11/28/thanksgiving-in-a-cost-of-living-crisis/</guid>
+            <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Trump Demands Probe Into ‘Fake’ Economic Figures]]></title>
             <link>https://time.com/article/2026/11/27/trump-thanksgiving-truth-social-economic-data-growth-estimate-revision-election/</link>
@@ -68,7 +74,6 @@
         </item>
         <item>
             <title><![CDATA[Connection Must Be More Than a Holiday Tradition]]></title>
-            <description><![CDATA[The connection that Thanksgiving creates should inspire us to address the loneliness epidemic, writes Suzanne McCormick.]]></description>
             <link>https://time.com/article/2026/11/26/connection-must-be-more-than-a-holiday-tradition/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/26/connection-must-be-more-than-a-holiday-tradition/</guid>
             <dc:creator><![CDATA[Suzanne McCormick]]></dc:creator>
@@ -3330,13 +3335,6 @@
             <link>https://time.com/article/2026/10/07/what-to-say-when-someone-shows-up-sick/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/07/what-to-say-when-someone-shows-up-sick/</guid>
             <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
-            <pubDate>Wed, 07 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Review: 'The Social Reckoning']]></title>
-            <link>https://time.com/article/2026/10/07/the-social-reckoning-review/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/07/the-social-reckoning-review/</guid>
-            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
             <pubDate>Wed, 07 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
