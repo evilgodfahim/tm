@@ -4,9 +4,9 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 08:17:19 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 17:20:02 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 08:17:19 GMT</pubDate>
+        <pubDate>Sun, 29 Nov 2026 17:20:02 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Thanksgiving in a Cost-of-Living Crisis]]></title>
@@ -16,7 +16,6 @@
         </item>
         <item>
             <title><![CDATA[Elon Musk Promised SpaceX Stock to Every Kid in America. Who Qualifies?]]></title>
-            <description><![CDATA[SpaceX and Elon Musk pledged stock to active Trump Accounts. Here’s who could qualify, when shares may arrive, and when families can sell.]]></description>
             <link>https://time.com/article/2026/11/28/elon-musk-promised-spacex-stock-to-every-kid-in-america-who-qualifies-/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/28/elon-musk-promised-spacex-stock-to-every-kid-in-america-who-qualifies-/</guid>
             <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
@@ -1294,6 +1293,7 @@
             <title><![CDATA[How Israel Will Choose Its Next Prime Minister, Explained]]></title>
             <link>https://time.com/article/2026/11/10/how-israel-will-choose-its-next-prime-minister-explained/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/10/how-israel-will-choose-its-next-prime-minister-explained/</guid>
+            <dc:creator><![CDATA[Rebecca Schneid and T. Michelle Murphy]]></dc:creator>
             <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
