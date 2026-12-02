@@ -4,10 +4,99 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 01 Dec 2026 08:10:23 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 06:21:57 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 01 Dec 2026 08:10:23 GMT</pubDate>
+        <pubDate>Wed, 02 Dec 2026 06:21:57 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Warren Buffett, ‘The Rock Star of Capitalism,’ Dies]]></title>
+            <description><![CDATA[Warren Buffett, the Omaha billionaire whose investing prowess made him one of the world's richest people, has died.]]></description>
+            <link>https://time.com/article/2026/12/02/warren-buffett-dies/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/02/warren-buffett-dies/</guid>
+            <dc:creator><![CDATA[Alana Semuels]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Many Versions of Michael Caine]]></title>
+            <link>https://time.com/article/2026/12/02/michael-caine-remembrance-legacy/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/02/michael-caine-remembrance-legacy/</guid>
+            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Lawmakers Slam Jensen Huang’s ‘Willful Blindness’ After Hourslong Hearing]]></title>
+            <link>https://time.com/article/2026/12/01/jensen-huang-spy-chinese-testimony-congress/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/01/jensen-huang-spy-chinese-testimony-congress/</guid>
+            <dc:creator><![CDATA[Philip Wang and Chad de Guzman]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Senators Who Voted for Van Hollen Over Schumer]]></title>
+            <link>https://time.com/article/2026/12/01/senate-majority-leader-schumer-van-hollen-vote-democrats/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/01/senate-majority-leader-schumer-van-hollen-vote-democrats/</guid>
+            <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What Trump's Proposed Credit Card Interest Rate Cap Could Mean for Ballooning Debt]]></title>
+            <link>https://time.com/article/2026/12/01/credit-card-interest-rate-cap-trump-warren-democrats/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/01/credit-card-interest-rate-cap-trump-warren-democrats/</guid>
+            <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[U.S. Population Set for Historic Decline]]></title>
+            <link>https://time.com/article/2026/12/01/u-s-population-set-for-historic-decline-due-to-trump-s-immigration-crackdown/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/01/u-s-population-set-for-historic-decline-due-to-trump-s-immigration-crackdown/</guid>
+            <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[We Don’t Know How AI Systems Work. Mathematics Can Help]]></title>
+            <link>https://time.com/article/2026/12/01/we-don-t-know-how-ai-systems-work-mathematics-can-help/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/01/we-don-t-know-how-ai-systems-work-mathematics-can-help/</guid>
+            <dc:creator><![CDATA[Jacob Tsimerman]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[‘Forever Chemicals’ Are Linked to Higher Rates of Aggressive Breast Cancer]]></title>
+            <link>https://time.com/article/2026/12/01/pfas-forever-chemicals-linked-to-higher-rates-of-aggressive-breast-cancer/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/01/pfas-forever-chemicals-linked-to-higher-rates-of-aggressive-breast-cancer/</guid>
+            <dc:creator><![CDATA[Dominique Mosbergen]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dress Yourself Into a Better Mood]]></title>
+            <link>https://time.com/article/2026/12/01/dopamine-dressing-better-mood/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/01/dopamine-dressing-better-mood/</guid>
+            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Is a Bidet Better Than Toilet Paper? Here’s What the Science Says]]></title>
+            <link>https://time.com/article/2026/12/01/is-a-bidet-better-than-toilet-paper-what-the-science-says/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/01/is-a-bidet-better-than-toilet-paper-what-the-science-says/</guid>
+            <dc:creator><![CDATA[Dominique Mosbergen]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The 10 Best Video Games of 2026]]></title>
+            <link>https://time.com/article/2026/12/01/the-10-best-video-games-of-2026/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/01/the-10-best-video-games-of-2026/</guid>
+            <dc:creator><![CDATA[Richard Newby]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The AI Debate About Human Sovereignty]]></title>
+            <link>https://time.com/article/2026/12/01/the-ai-debate-about-human-sovereignty/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/01/the-ai-debate-about-human-sovereignty/</guid>
+            <dc:creator><![CDATA[Will Marshall]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Climate Change and El Niño Are Intensifying the Southern California Floods]]></title>
+            <link>https://time.com/article/2026/12/01/climate-el-nino-southern-california-flooding/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/01/climate-el-nino-southern-california-flooding/</guid>
+            <dc:creator><![CDATA[Simmone Shah]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Spanish Prime Minister Sánchez Resigns as Socialist Party Leader After Election Defeat]]></title>
             <link>https://time.com/article/2026/11/30/spain-election-results-conservatives-pp-far-right-vox-sanchez-feijoo-abascal-explainer/</link>
@@ -28,7 +117,6 @@
         </item>
         <item>
             <title><![CDATA[The World Just Hit a Record 10 Days of Above 2°C]]></title>
-            <description><![CDATA[A new—and worrisome—record is set]]></description>
             <link>https://time.com/article/2026/11/30/climate-2C-november-global-temperatures/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/30/climate-2C-november-global-temperatures/</guid>
             <dc:creator><![CDATA[Jeffrey Kluger]]></dc:creator>
@@ -38,14 +126,12 @@
             <title><![CDATA[How Canada's New Border Entry Rules Will Impact Americans]]></title>
             <link>https://time.com/article/2026/11/30/how-canada-new-border-entry-rules-will-impact-americans/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/30/how-canada-new-border-entry-rules-will-impact-americans/</guid>
-            <dc:creator><![CDATA[Callum Sutherland and Olivia-Anne Cleary]]></dc:creator>
             <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Higher Grocery Prices Are Linked to Anxiety]]></title>
             <link>https://time.com/article/2026/11/30/grocery-prices-anxiety/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/30/grocery-prices-anxiety/</guid>
-            <dc:creator><![CDATA[Jeffrey Kluger]]></dc:creator>
             <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -123,6 +209,7 @@
             <title><![CDATA[Why You Should Train to Be Ethically Fit]]></title>
             <link>https://time.com/article/2026/11/27/why-you-should-train-to-be-ethically-fit/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/27/why-you-should-train-to-be-ethically-fit/</guid>
+            <dc:creator><![CDATA[David W. Miller]]></dc:creator>
             <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -161,6 +248,7 @@
             <title><![CDATA[Why 'The Hunting Wives' Is So Addictive]]></title>
             <link>https://time.com/article/2026/11/26/what-makes-the-hunting-wives-addictive-tv/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/26/what-makes-the-hunting-wives-addictive-tv/</guid>
+            <dc:creator><![CDATA[Judy Berman]]></dc:creator>
             <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -376,6 +464,13 @@
             <title><![CDATA[Canada Pushes Back Against Public Rebuke From Pentagon]]></title>
             <link>https://time.com/article/2026/11/24/hegseth-pentagon-accuses-canada-failing-credible-defense-partner/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/24/hegseth-pentagon-accuses-canada-failing-credible-defense-partner/</guid>
+            <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why ‘Aqua Splash’ Is Pantone’s 2027 Color of the Year]]></title>
+            <description><![CDATA[Pantone executives say the color reflects a growing public desire for “sharpening focus in a deeply digital world.”]]></description>
+            <link>https://time.com/article/2026/11/24/why-aqua-splash-is-pantone-s-2027-color-of-the-year/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/11/24/why-aqua-splash-is-pantone-s-2027-color-of-the-year/</guid>
             <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3242,99 +3337,6 @@
             <guid isPermaLink="true">https://time.com/article/2026/10/09/favorite-song-pain-relief/</guid>
             <dc:creator><![CDATA[Jeffrey Kluger]]></dc:creator>
             <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[On the Ground at the Power to the People Festival]]></title>
-            <link>https://time.com/article/2026/10/09/power-to-the-people-festival-tom-morello-springsteen/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/09/power-to-the-people-festival-tom-morello-springsteen/</guid>
-            <dc:creator><![CDATA[Eric Cortellessa]]></dc:creator>
-            <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Most Important Climate Fight You've Never Heard About]]></title>
-            <link>https://time.com/article/2026/10/09/carbon-accounting-greenhouse-gas-protocol/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/09/carbon-accounting-greenhouse-gas-protocol/</guid>
-            <dc:creator><![CDATA[Justin Worland]]></dc:creator>
-            <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[He's Running In a District Trump Won By 21 Points. Democrats See an Opening]]></title>
-            <link>https://time.com/article/2026/10/08/Tennessee-Justin-Pearson-poll-election-gerrymandering-DCCC/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/08/Tennessee-Justin-Pearson-poll-election-gerrymandering-DCCC/</guid>
-            <dc:creator><![CDATA[Philip Wang]]></dc:creator>
-            <pubDate>Thu, 08 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[At San Antonio Rally, Trump Warns He’ll ‘Never Forgive’ Texas if Talarico Wins]]></title>
-            <link>https://time.com/article/2026/10/08/trump-rally-san-antonio-texas-talarico/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/08/trump-rally-san-antonio-texas-talarico/</guid>
-            <pubDate>Thu, 08 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump Administration Proposes $70K Fee for International Students to Work in U.S.]]></title>
-            <link>https://time.com/article/2026/10/08/international-student-training-opt-fee-work-trump-administration/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/08/international-student-training-opt-fee-work-trump-administration/</guid>
-            <pubDate>Thu, 08 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Houthi Attacks on Saudi Airports Kill 3 Amid Escalating War in Yemen]]></title>
-            <link>https://time.com/article/2026/10/08/saudi-arabia-yemen-houthi-rebels-airport-attacks-war/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/08/saudi-arabia-yemen-houthi-rebels-airport-attacks-war/</guid>
-            <pubDate>Thu, 08 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Excellence of Shai Gilgeous-Alexander]]></title>
-            <description><![CDATA[The OKC Thunder superstar believes he's the best player in the NBA]]></description>
-            <link>https://time.com/article/2026/10/08/shai-gilgeous-alexander-sga-interview/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/08/shai-gilgeous-alexander-sga-interview/</guid>
-            <pubDate>Thu, 08 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA['Cupertino' Is the Best Network Lawyer Show in Ages]]></title>
-            <link>https://time.com/article/2026/10/08/cupertino-review-cbs/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/08/cupertino-review-cbs/</guid>
-            <pubDate>Thu, 08 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Meet the Nobel Peace Prize Contenders Who Could Beat Trump This Year]]></title>
-            <link>https://time.com/article/2026/10/08/meet-the-nobel-peace-prize-contenders-that-could-beat-trump/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/08/meet-the-nobel-peace-prize-contenders-that-could-beat-trump/</guid>
-            <pubDate>Thu, 08 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Eye Cells May Have Been Rejuvenated for the First Time in People]]></title>
-            <link>https://time.com/article/2026/10/08/eye-cells-rejuvenated-for-the-first-time-in-people/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/08/eye-cells-rejuvenated-for-the-first-time-in-people/</guid>
-            <dc:creator><![CDATA[Alice Park]]></dc:creator>
-            <pubDate>Thu, 08 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Senate Investigation Challenges Big Tech’s Case for AI Data Centers]]></title>
-            <link>https://time.com/article/2026/10/08/senate-investigation-ai-data-centers/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/08/senate-investigation-ai-data-centers/</guid>
-            <dc:creator><![CDATA[Nik Popli]]></dc:creator>
-            <pubDate>Thu, 08 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What to Know About Hurricane Isaias]]></title>
-            <link>https://time.com/article/2026/10/08/hurricane-isaias-what-to-know/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/08/hurricane-isaias-what-to-know/</guid>
-            <dc:creator><![CDATA[Simmone Shah]]></dc:creator>
-            <pubDate>Thu, 08 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[60 Million Kids Auto-Enrolled in Trump Accounts: What Parents Should Know]]></title>
-            <link>https://time.com/article/2026/10/08/trump-accounts-automatic-enrollment-children-investment/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/08/trump-accounts-automatic-enrollment-children-investment/</guid>
-            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
-            <pubDate>Thu, 08 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Great Healthcare Cost Hike Is Here]]></title>
-            <link>https://time.com/article/2026/10/08/the-great-healthcare-cost-hike-is-here/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/08/the-great-healthcare-cost-hike-is-here/</guid>
-            <dc:creator><![CDATA[Neale Mahoney]]></dc:creator>
-            <pubDate>Thu, 08 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
