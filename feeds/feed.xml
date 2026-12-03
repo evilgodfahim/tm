@@ -4,10 +4,17 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 02 Dec 2026 06:21:57 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 08:30:58 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 02 Dec 2026 06:21:57 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 08:30:58 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Netflix's 'Pride and Prejudice': TV Review]]></title>
+            <link>https://time.com/article/2026/12/03/pride-and-prejudice-netflix-review/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/03/pride-and-prejudice-netflix-review/</guid>
+            <dc:creator><![CDATA[Judy Berman]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Warren Buffett, ‘The Rock Star of Capitalism,’ Dies]]></title>
             <description><![CDATA[Warren Buffett, the Omaha billionaire whose investing prowess made him one of the world's richest people, has died.]]></description>
@@ -18,9 +25,77 @@
         </item>
         <item>
             <title><![CDATA[The Many Versions of Michael Caine]]></title>
+            <description><![CDATA[There’s so much Michael Caine to love that there’s no good starting or ending point: His life was all middle, and it was a grand one]]></description>
             <link>https://time.com/article/2026/12/02/michael-caine-remembrance-legacy/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/02/michael-caine-remembrance-legacy/</guid>
-            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Emmanuel Macron Defends His Legacy]]></title>
+            <description><![CDATA[As his country struggles and the end of his term looms, the French President talks to TIME about what he has achieved—and what he sees ahead.]]></description>
+            <link>https://time.com/article/2026/12/02/emmanuel-macron-interview/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/02/emmanuel-macron-interview/</guid>
+            <dc:creator><![CDATA[Vivienne Walt]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What’s in the New Epstein Files Bill Congress Just Passed?]]></title>
+            <link>https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/</guid>
+            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[GLP-1s May Keep Breast Cancer from Coming Back]]></title>
+            <link>https://time.com/article/2026/12/02/glp-1s-may-help-keep-breast-cancer-from-coming-back/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/02/glp-1s-may-help-keep-breast-cancer-from-coming-back/</guid>
+            <dc:creator><![CDATA[Alice Park]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files]]></title>
+            <link>https://time.com/article/2026/12/02/four-republican-lawmakers-who-voted-against-release-of-more-epstein-files/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/02/four-republican-lawmakers-who-voted-against-release-of-more-epstein-files/</guid>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How Democrats Are Seeking to Crack Down on Trading in Washington]]></title>
+            <link>https://time.com/article/2026/12/02/congress-federal-government-stock-trading-prediction-market-betting-democrats/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/02/congress-federal-government-stock-trading-prediction-market-betting-democrats/</guid>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[SCOTUS Appears Divided Over AR-15 Bans]]></title>
+            <link>https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/</guid>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What Happens When Women Have a Seat at the Table]]></title>
+            <link>https://time.com/article/2026/12/02/what-happens-when-women-have-a-seat-at-the-table/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/02/what-happens-when-women-have-a-seat-at-the-table/</guid>
+            <dc:creator><![CDATA[Jennifer Openshaw]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Aftermath of Young-Adult Cancer]]></title>
+            <link>https://time.com/article/2026/12/02/the-aftermath-of-young-adult-cancer/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/02/the-aftermath-of-young-adult-cancer/</guid>
+            <dc:creator><![CDATA[Madison Chapman]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to (Politely) Get Your Guests to Leave Your House]]></title>
+            <link>https://time.com/article/2026/12/02/how-to-politely-get-guests-to-go-home/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/02/how-to-politely-get-guests-to-go-home/</guid>
+            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The 10 Best TV Shows of 2026]]></title>
+            <link>https://time.com/article/2026/12/02/the-10-best-tv-shows-of-2026/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/02/the-10-best-tv-shows-of-2026/</guid>
+            <dc:creator><![CDATA[Judy Berman]]></dc:creator>
             <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -94,7 +169,6 @@
             <title><![CDATA[Climate Change and El Niño Are Intensifying the Southern California Floods]]></title>
             <link>https://time.com/article/2026/12/01/climate-el-nino-southern-california-flooding/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/01/climate-el-nino-southern-california-flooding/</guid>
-            <dc:creator><![CDATA[Simmone Shah]]></dc:creator>
             <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -468,9 +542,9 @@
         </item>
         <item>
             <title><![CDATA[Why ‘Aqua Splash’ Is Pantone’s 2027 Color of the Year]]></title>
-            <description><![CDATA[Pantone executives say the color reflects a growing public desire for “sharpening focus in a deeply digital world.”]]></description>
             <link>https://time.com/article/2026/11/24/why-aqua-splash-is-pantone-s-2027-color-of-the-year/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/24/why-aqua-splash-is-pantone-s-2027-color-of-the-year/</guid>
+            <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
             <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3264,79 +3338,6 @@
             <guid isPermaLink="true">https://time.com/article/2026/10/10/understanding-america-defense-spending-paradox/</guid>
             <dc:creator><![CDATA[Joshua Keating]]></dc:creator>
             <pubDate>Sat, 10 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump Says U.S. May Join Saudi Strikes on Houthis After Riyadh Airport Attacks]]></title>
-            <link>https://time.com/article/2026/10/10/trump-says-u-s-may-join-saudi-strikes-on-houthis-after-riyadh-airport-attacks/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/10/trump-says-u-s-may-join-saudi-strikes-on-houthis-after-riyadh-airport-attacks/</guid>
-            <dc:creator><![CDATA[T. Michelle Murphy]]></dc:creator>
-            <pubDate>Sat, 10 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Paternity Leave Is More Than a Perk. It Builds a Baby’s Brain]]></title>
-            <link>https://time.com/article/2026/10/10/paternity-leave-is-more-than-a-perk-it-builds-a-baby-s-brain/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/10/paternity-leave-is-more-than-a-perk-it-builds-a-baby-s-brain/</guid>
-            <dc:creator><![CDATA[Alvin Thomas]]></dc:creator>
-            <pubDate>Sat, 10 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Navanethem 'Navi' Pillay Wins the 2026 Nobel Peace Prize]]></title>
-            <link>https://time.com/article/2026/10/09/navanethem-navi-pillay-wins-the-2026-nobel-peace-prize/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/09/navanethem-navi-pillay-wins-the-2026-nobel-peace-prize/</guid>
-            <dc:creator><![CDATA[Olivia-Anne Cleary]]></dc:creator>
-            <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Mamdani Demands Trump End ICE Operations in New York After Shooting]]></title>
-            <link>https://time.com/article/2026/10/09/mamdani-trump-ice-shooting-new-york-dhs-oscar-belgal/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/09/mamdani-trump-ice-shooting-new-york-dhs-oscar-belgal/</guid>
-            <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Cornell 7 Case Demands More Than Outrage]]></title>
-            <link>https://time.com/article/2026/10/09/the-cornell-7-case-demands-more-than-outrage/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/09/the-cornell-7-case-demands-more-than-outrage/</guid>
-            <dc:creator><![CDATA[Tarana Burke]]></dc:creator>
-            <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[China Wants to Sell The World on Xinjiang-Farmed Fish]]></title>
-            <link>https://time.com/article/2026/10/09/china-xinjiang-fish-farming/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/09/china-xinjiang-fish-farming/</guid>
-            <dc:creator><![CDATA[Ian Urbina]]></dc:creator>
-            <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump Taps Katie Zacharia as Next White House Press Secretary]]></title>
-            <link>https://time.com/article/2026/10/09/katie-zacharia-white-house-press-secretary-leavitt-trump/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/09/katie-zacharia-white-house-press-secretary-leavitt-trump/</guid>
-            <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[NYPD Releases ICE Shooting Bodycam Footage]]></title>
-            <link>https://time.com/article/2026/10/09/nypd-releases-ice-shooting-bodycam-footage-Bronx/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/09/nypd-releases-ice-shooting-bodycam-footage-Bronx/</guid>
-            <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Ken Paxton's Estranged Wife Is Wading Into the Texas Senate Battle]]></title>
-            <link>https://time.com/article/2026/10/09/angela-paxton-texas-senate-race-midterm-elections-republicans/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/09/angela-paxton-texas-senate-race-midterm-elections-republicans/</guid>
-            <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The New Fight to Legitimize Conversion Therapy]]></title>
-            <link>https://time.com/article/2026/10/09/the-new-fight-to-legitimize-conversion-therapy/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/09/the-new-fight-to-legitimize-conversion-therapy/</guid>
-            <dc:creator><![CDATA[Timothy Schraeder Rodriguez]]></dc:creator>
-            <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Your Favorite Song Might Make Pain Hurt Less]]></title>
-            <link>https://time.com/article/2026/10/09/favorite-song-pain-relief/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/09/favorite-song-pain-relief/</guid>
-            <dc:creator><![CDATA[Jeffrey Kluger]]></dc:creator>
-            <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
