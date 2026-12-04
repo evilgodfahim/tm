@@ -4,15 +4,14 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 15:34:11 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 22:54:54 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 04 Dec 2026 15:34:11 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 22:54:54 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[The AI Race America Needs to Win]]></title>
             <link>https://time.com/article/2026/12/04/the-ai-race-america-needs-to-win/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/04/the-ai-race-america-needs-to-win/</guid>
-            <dc:creator><![CDATA[Senator Mark Kelly]]></dc:creator>
             <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -22,9 +21,72 @@
             <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Who Are the Top Republican Presidential Contenders for 2028 After the Midterms?]]></title>
+            <title><![CDATA[The Top Republican Presidential Contenders for 2028]]></title>
             <link>https://time.com/article/2026/12/04/2028-presidential-election-republican-contenders/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/04/2028-presidential-election-republican-contenders/</guid>
+            <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why Ukraine’s Bid for NATO Membership Remains So Divisive]]></title>
+            <description><![CDATA[Ukraine’s yearslong pursuit of NATO membership has returned to the forefront of discussions as security guarantees for Kyiv are negotiated.]]></description>
+            <link>https://time.com/article/2026/12/04/ukraine-bid-for-nato-membership-russia-war/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/04/ukraine-bid-for-nato-membership-russia-war/</guid>
+            <dc:creator><![CDATA[Callum Sutherland]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Democrats Have Secured the Largest House Majority in More Than 30 Years]]></title>
+            <link>https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/</guid>
+            <dc:creator><![CDATA[Chantelle Lee]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What Is the New Federal School Choice Tax Credit?]]></title>
+            <link>https://time.com/article/2026/12/04/education-freedom-tax-credit-school-choice-states/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/04/education-freedom-tax-credit-school-choice-states/</guid>
+            <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[It’s Okay to Leave the Party Early]]></title>
+            <link>https://time.com/article/2026/12/04/it-s-okay-to-leave-the-party-early/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/04/it-s-okay-to-leave-the-party-early/</guid>
+            <dc:creator><![CDATA[Ryan Fehr]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The 10 Best Albums of 2026]]></title>
+            <link>https://time.com/article/2026/12/04/the-10-best-albums-of-2026/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/04/the-10-best-albums-of-2026/</guid>
+            <dc:creator><![CDATA[Jenn Pelly]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA['Pride and Prejudice' Adaptations, Ranked]]></title>
+            <link>https://time.com/article/2026/12/04/pride-and-prejudice-adaptations-ranked/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/04/pride-and-prejudice-adaptations-ranked/</guid>
+            <dc:creator><![CDATA[Judy Berman]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Review: 'Behemoth!']]></title>
+            <link>https://time.com/article/2026/12/04/behemoth-movie-review/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/04/behemoth-movie-review/</guid>
+            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.]]></title>
+            <link>https://time.com/article/2026/12/04/jensen-huang-hearing-democrats-republicans/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/04/jensen-huang-hearing-democrats-republicans/</guid>
+            <dc:creator><![CDATA[Naomi Nix]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Permitting Bill's Real Climate Test Starts Now]]></title>
+            <link>https://time.com/article/2026/12/04/baaja-permitting-reform-climate-change/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/04/baaja-permitting-reform-climate-change/</guid>
+            <dc:creator><![CDATA[Justin Worland]]></dc:creator>
             <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -36,10 +98,8 @@
         </item>
         <item>
             <title><![CDATA[Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress]]></title>
-            <description><![CDATA[Senators didn't appear to believe Huang’s claims of ignorance around Nvidia chips ending up in China]]></description>
             <link>https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/</guid>
-            <dc:creator><![CDATA[Philip Wang]]></dc:creator>
             <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -101,12 +161,20 @@
             <title><![CDATA[We Must Stop Funding Trump’s War in Iran]]></title>
             <link>https://time.com/article/2026/12/03/we-must-stop-funding-trump-s-war-in-iran/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/03/we-must-stop-funding-trump-s-war-in-iran/</guid>
+            <dc:creator><![CDATA[Senator Tammy Duckworth]]></dc:creator>
             <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Donald Trump Could Save Baseball]]></title>
             <link>https://time.com/article/2026/12/03/donald-trump-could-save-baseball/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/03/donald-trump-could-save-baseball/</guid>
+            <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Holiday Season Has Lost Its Sense of Time]]></title>
+            <link>https://time.com/article/2026/12/03/the-holiday-season-has-lost-its-sense-of-time/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/03/the-holiday-season-has-lost-its-sense-of-time/</guid>
+            <dc:creator><![CDATA[Rainesford Stauffer]]></dc:creator>
             <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3271,70 +3339,6 @@
             <guid isPermaLink="true">https://time.com/article/2026/10/14/cornell-community-reacts-to-fraternity-party-pause/</guid>
             <dc:creator><![CDATA[Rebecca Schneid and Connor Greene]]></dc:creator>
             <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can Trump Strip Ilhan Omar of Her Citizenship? Here's How the Process Works]]></title>
-            <link>https://time.com/article/2026/10/14/ilhan-omar-citizenship-investigation-denaturalization-DOJ/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/14/ilhan-omar-citizenship-investigation-denaturalization-DOJ/</guid>
-            <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[AI Is Helping Bring Back the Dodo]]></title>
-            <link>https://time.com/article/2026/10/14/ai-dodo-colossal-biosciences/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/14/ai-dodo-colossal-biosciences/</guid>
-            <dc:creator><![CDATA[Jeffrey Kluger]]></dc:creator>
-            <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Who Runs the Catholic Church While the Pope Is Hospitalized?]]></title>
-            <link>https://time.com/article/2026/10/14/who-leads-catholic-church-when-the-pope-is-hospitalized-sick-pope-leo/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/14/who-leads-catholic-church-when-the-pope-is-hospitalized-sick-pope-leo/</guid>
-            <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Guilfoyle Resigns at Trump's Request Following Credit Card Scandal]]></title>
-            <link>https://time.com/article/2026/10/13/trump-has-asked-guilfoyle-to-resign-says-new-white-house-press-secretary/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/13/trump-has-asked-guilfoyle-to-resign-says-new-white-house-press-secretary/</guid>
-            <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cornell Halts Fraternity Parties After Jane Doe’s Lawsuit]]></title>
-            <link>https://time.com/article/2026/10/13/cornell-halts-fraternity-parties-after-jane-doe-s-lawsuit/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/13/cornell-halts-fraternity-parties-after-jane-doe-s-lawsuit/</guid>
-            <dc:creator><![CDATA[Chantelle Lee]]></dc:creator>
-            <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[In India, a Dark Shadow Falls on Its Vaunted Elections]]></title>
-            <link>https://time.com/article/2026/10/13/india-modi-protests-voter-removal-election-commission/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/13/india-modi-protests-voter-removal-election-commission/</guid>
-            <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[These Infections Are Linked to 12% of New Cancer Cases]]></title>
-            <link>https://time.com/article/2026/10/13/infections-linked-to-new-cancer-cases/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/13/infections-linked-to-new-cancer-cases/</guid>
-            <dc:creator><![CDATA[Veronique Greenwood]]></dc:creator>
-            <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Elon Musk Learned to Love Political Spending Again]]></title>
-            <link>https://time.com/article/2026/10/13/elon-musk-political-campaign-spending-trump-republicans/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/13/elon-musk-political-campaign-spending-trump-republicans/</guid>
-            <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The New Campaign Strategy: Don’t Debate]]></title>
-            <link>https://time.com/article/2026/10/13/new-candidate-strategy-don-t-debate/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/13/new-candidate-strategy-don-t-debate/</guid>
-            <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA['Crystal Lake' Is Totally Pointless]]></title>
-            <link>https://time.com/article/2026/10/13/crystal-lake-review-peacock/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/13/crystal-lake-review-peacock/</guid>
-            <dc:creator><![CDATA[Judy Berman]]></dc:creator>
-            <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
