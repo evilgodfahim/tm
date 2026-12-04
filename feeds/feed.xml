@@ -4,15 +4,78 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 03 Dec 2026 08:30:58 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 06:55:55 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 03 Dec 2026 08:30:58 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 06:55:55 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Netflix's 'Pride and Prejudice': TV Review]]></title>
             <link>https://time.com/article/2026/12/03/pride-and-prejudice-netflix-review/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/03/pride-and-prejudice-netflix-review/</guid>
             <dc:creator><![CDATA[Judy Berman]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress]]></title>
+            <description><![CDATA[Senators didn't appear to believe Huang’s claims of ignorance around Nvidia chips ending up in China]]></description>
+            <link>https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/</guid>
+            <dc:creator><![CDATA[Philip Wang]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth]]></title>
+            <link>https://time.com/article/2026/12/03/trump-denies-pete-hegseth-defense-secretary-replacements-report/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/03/trump-denies-pete-hegseth-defense-secretary-replacements-report/</guid>
+            <dc:creator><![CDATA[Chantelle Lee]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Reports Suggest Fighting in Hormuz More Intense Than U.S. Has Disclosed]]></title>
+            <link>https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/</guid>
+            <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The 10 Best Movies of 2026]]></title>
+            <description><![CDATA[From 'Tony' to 'Tender Loving Care']]></description>
+            <link>https://time.com/article/2026/12/03/the-10-best-movies-of-2026/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/03/the-10-best-movies-of-2026/</guid>
+            <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What a Coronary Artery Calcium Scan Can Tell You About Your Heart]]></title>
+            <link>https://time.com/article/2026/12/03/what-a-coronary-artery-calcium-cac-scan-says-about-heart-health/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/03/what-a-coronary-artery-calcium-cac-scan-says-about-heart-health/</guid>
+            <dc:creator><![CDATA[Stacey Colino]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How 'La Bola Negra' Became a Global Sensation]]></title>
+            <link>https://time.com/article/2026/12/03/la-bola-negra-los-javis-interview/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/03/la-bola-negra-los-javis-interview/</guid>
+            <dc:creator><![CDATA[Barry Levitt]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A Cryptography Warning Shook Bitcoin. Here’s What It Actually Means]]></title>
+            <link>https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/</guid>
+            <dc:creator><![CDATA[Andrew R. Chow]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AI Is in the Classroom. Privacy Rules Should Be Too]]></title>
+            <link>https://time.com/article/2026/12/03/ai-is-in-the-classroom/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/03/ai-is-in-the-classroom/</guid>
+            <dc:creator><![CDATA[Randi Weingarten and Brad Smith]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Nvidia CEO Jensen Huang to Face Senators in Televised Hearing]]></title>
+            <link>https://time.com/article/2026/12/03/jensen-huang-nvidia-affair-china-megaspeed-testimony-senate/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/03/jensen-huang-nvidia-affair-china-megaspeed-testimony-senate/</guid>
+            <dc:creator><![CDATA[Chad de Guzman]]></dc:creator>
             <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -25,14 +88,13 @@
         </item>
         <item>
             <title><![CDATA[The Many Versions of Michael Caine]]></title>
-            <description><![CDATA[There’s so much Michael Caine to love that there’s no good starting or ending point: His life was all middle, and it was a grand one]]></description>
             <link>https://time.com/article/2026/12/02/michael-caine-remembrance-legacy/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/02/michael-caine-remembrance-legacy/</guid>
+            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
             <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Emmanuel Macron Defends His Legacy]]></title>
-            <description><![CDATA[As his country struggles and the end of his term looms, the French President talks to TIME about what he has achieved—and what he sees ahead.]]></description>
             <link>https://time.com/article/2026/12/02/emmanuel-macron-interview/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/02/emmanuel-macron-interview/</guid>
             <dc:creator><![CDATA[Vivienne Walt]]></dc:creator>
@@ -49,7 +111,6 @@
             <title><![CDATA[GLP-1s May Keep Breast Cancer from Coming Back]]></title>
             <link>https://time.com/article/2026/12/02/glp-1s-may-help-keep-breast-cancer-from-coming-back/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/02/glp-1s-may-help-keep-breast-cancer-from-coming-back/</guid>
-            <dc:creator><![CDATA[Alice Park]]></dc:creator>
             <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -169,6 +230,7 @@
             <title><![CDATA[Climate Change and El Niño Are Intensifying the Southern California Floods]]></title>
             <link>https://time.com/article/2026/12/01/climate-el-nino-southern-california-flooding/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/01/climate-el-nino-southern-california-flooding/</guid>
+            <dc:creator><![CDATA[Simmone Shah]]></dc:creator>
             <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3277,67 +3339,6 @@
             <guid isPermaLink="true">https://time.com/article/2026/10/12/republicans-democrats-call-for-trump-to-reverse-course-on-russia-diesel-deal/</guid>
             <dc:creator><![CDATA[Tiago Ventura]]></dc:creator>
             <pubDate>Mon, 12 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Trump’s Policies Are Testing Farmers’ Loyalty Ahead of Midterms]]></title>
-            <link>https://time.com/article/2026/10/12/trump-policies-are-testing-farmers-loyalty-ahead-of-midterms/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/12/trump-policies-are-testing-farmers-loyalty-ahead-of-midterms/</guid>
-            <dc:creator><![CDATA[Callum Sutherland]]></dc:creator>
-            <pubDate>Mon, 12 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What to Know About the Controversy Surrounding Kimberly Guilfoyle]]></title>
-            <link>https://time.com/article/2026/10/12/kimberly-guilfoyle-controversy-explainer-trump-rubio/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/12/kimberly-guilfoyle-controversy-explainer-trump-rubio/</guid>
-            <pubDate>Mon, 12 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Case for Shifting Mental Health Care From Institutions to Communities]]></title>
-            <link>https://time.com/article/2026/10/12/the-case-for-shifting-mental-health-care-from-institutions-to-communities/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/12/the-case-for-shifting-mental-health-care-from-institutions-to-communities/</guid>
-            <dc:creator><![CDATA[Anura Kumara Dissanayake]]></dc:creator>
-            <pubDate>Mon, 12 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Rep. Ilhan Omar Says She Will ‘Not Be Silenced’ After Federal Agents Raid Her Home]]></title>
-            <link>https://time.com/article/2026/10/12/Ilhan-omar-home-raid-federal-agents-immigration-allegations-democrats-response/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/12/Ilhan-omar-home-raid-federal-agents-immigration-allegations-democrats-response/</guid>
-            <dc:creator><![CDATA[Olivia-Anne Cleary]]></dc:creator>
-            <pubDate>Mon, 12 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[We Need to Bring Back Matchmaking Our Friends]]></title>
-            <link>https://time.com/article/2026/10/12/we-need-to-bring-back-matchmaking-our-friends/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/12/we-need-to-bring-back-matchmaking-our-friends/</guid>
-            <dc:creator><![CDATA[Meehika Barua]]></dc:creator>
-            <pubDate>Mon, 12 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What to Know About Trump’s Russia-Ukraine ‘Energy Ceasefire’ Claim]]></title>
-            <link>https://time.com/article/2026/10/11/trump-claims-russia-and-ukraine-have-agreed-to-an-energy-ceasefire-/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/11/trump-claims-russia-and-ukraine-have-agreed-to-an-energy-ceasefire-/</guid>
-            <pubDate>Sun, 11 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Benefits of Prescribing Food as Medicine]]></title>
-            <link>https://time.com/article/2026/10/11/the-benefits-of-prescribing-food-as-medicine/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/11/the-benefits-of-prescribing-food-as-medicine/</guid>
-            <dc:creator><![CDATA[Sadiya S. Khan]]></dc:creator>
-            <pubDate>Sun, 11 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why We Must Invest in Scientists, Not Just Science]]></title>
-            <link>https://time.com/article/2026/10/10/why-we-must-invest-in-scientists-not-just-science/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/10/why-we-must-invest-in-scientists-not-just-science/</guid>
-            <dc:creator><![CDATA[Nicholas B. Dirks]]></dc:creator>
-            <pubDate>Sat, 10 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Under the Gun: Understanding America’s Defense Spending Paradox]]></title>
-            <link>https://time.com/article/2026/10/10/understanding-america-defense-spending-paradox/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/10/understanding-america-defense-spending-paradox/</guid>
-            <dc:creator><![CDATA[Joshua Keating]]></dc:creator>
-            <pubDate>Sat, 10 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
