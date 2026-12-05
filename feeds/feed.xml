@@ -4,9 +4,9 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 22:54:54 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 03:59:35 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 04 Dec 2026 22:54:54 GMT</pubDate>
+        <pubDate>Sat, 05 Dec 2026 03:59:35 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[The AI Race America Needs to Win]]></title>
@@ -28,7 +28,6 @@
         </item>
         <item>
             <title><![CDATA[Why Ukraine’s Bid for NATO Membership Remains So Divisive]]></title>
-            <description><![CDATA[Ukraine’s yearslong pursuit of NATO membership has returned to the forefront of discussions as security guarantees for Kyiv are negotiated.]]></description>
             <link>https://time.com/article/2026/12/04/ukraine-bid-for-nato-membership-russia-war/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/04/ukraine-bid-for-nato-membership-russia-war/</guid>
             <dc:creator><![CDATA[Callum Sutherland]]></dc:creator>
@@ -36,6 +35,7 @@
         </item>
         <item>
             <title><![CDATA[Democrats Have Secured the Largest House Majority in More Than 30 Years]]></title>
+            <description><![CDATA[Democrats have officially won 260 seats in the House of Representatives, with two races yet to be called.]]></description>
             <link>https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/</guid>
             <dc:creator><![CDATA[Chantelle Lee]]></dc:creator>
