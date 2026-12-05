@@ -4,16 +4,30 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 13:01:44 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 21:38:57 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 05 Dec 2026 13:01:44 GMT</pubDate>
+        <pubDate>Sat, 05 Dec 2026 21:38:57 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?]]></title>
-            <description><![CDATA[More guns are being sold across the U.S. But to predict gun violence, it’s more important to know who is buying them—which is not tracked.]]></description>
             <link>https://time.com/article/2026/12/05/americans-are-buying-more-guns-gun-violence-is-falling-what-s-going-on-/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/05/americans-are-buying-more-guns-gun-violence-is-falling-what-s-going-on-/</guid>
             <dc:creator><![CDATA[T. Michelle Murphy and Rebecca Schneid]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran]]></title>
+            <description><![CDATA[Mojtaba Khamenei is consolidating power in Iran. The rise of Mohsen Rezaei reflects the ascendance of hardliners more closely aligned with the new supreme leader.]]></description>
+            <link>https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/</guid>
+            <dc:creator><![CDATA[Hamidreza Azizi]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Trump Names Michael Waltz as Next White House Press Secretary]]></title>
+            <link>https://time.com/article/2026/12/05/trump-names-michael-waltz-as-next-white-house-press-secretary/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/05/trump-names-michael-waltz-as-next-white-house-press-secretary/</guid>
+            <dc:creator><![CDATA[T. Michelle Murphy]]></dc:creator>
             <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -39,14 +53,12 @@
             <title><![CDATA[Why Ukraine’s Bid for NATO Membership Remains So Divisive]]></title>
             <link>https://time.com/article/2026/12/04/ukraine-bid-for-nato-membership-russia-war/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/04/ukraine-bid-for-nato-membership-russia-war/</guid>
-            <dc:creator><![CDATA[Callum Sutherland]]></dc:creator>
             <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Democrats Have Secured the Largest House Majority in More Than 30 Years]]></title>
             <link>https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/</guid>
-            <dc:creator><![CDATA[Chantelle Lee]]></dc:creator>
             <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3324,20 +3336,6 @@
             <link>https://time.com/article/2026/10/14/climate-change-accelerating-study/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/14/climate-change-accelerating-study/</guid>
             <dc:creator><![CDATA[Simmone Shah]]></dc:creator>
-            <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[In Defense of the Disney Adult]]></title>
-            <link>https://time.com/article/2026/10/14/in-defense-of-the-disney-adult/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/14/in-defense-of-the-disney-adult/</guid>
-            <dc:creator><![CDATA[Jada Gomez]]></dc:creator>
-            <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What to Know About Pope Leo's Lung Cancer Diagnosis]]></title>
-            <link>https://time.com/article/2026/10/14/pope-leo-lung-cancer-what-to-know/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/14/pope-leo-lung-cancer-what-to-know/</guid>
-            <dc:creator><![CDATA[Alice Park]]></dc:creator>
             <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
