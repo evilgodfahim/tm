@@ -4,14 +4,23 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 03:59:35 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 13:01:44 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 05 Dec 2026 03:59:35 GMT</pubDate>
+        <pubDate>Sat, 05 Dec 2026 13:01:44 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?]]></title>
+            <description><![CDATA[More guns are being sold across the U.S. But to predict gun violence, it’s more important to know who is buying them—which is not tracked.]]></description>
+            <link>https://time.com/article/2026/12/05/americans-are-buying-more-guns-gun-violence-is-falling-what-s-going-on-/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/05/americans-are-buying-more-guns-gun-violence-is-falling-what-s-going-on-/</guid>
+            <dc:creator><![CDATA[T. Michelle Murphy and Rebecca Schneid]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[The AI Race America Needs to Win]]></title>
             <link>https://time.com/article/2026/12/04/the-ai-race-america-needs-to-win/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/04/the-ai-race-america-needs-to-win/</guid>
+            <dc:creator><![CDATA[Senator Mark Kelly]]></dc:creator>
             <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -35,7 +44,6 @@
         </item>
         <item>
             <title><![CDATA[Democrats Have Secured the Largest House Majority in More Than 30 Years]]></title>
-            <description><![CDATA[Democrats have officially won 260 seats in the House of Representatives, with two races yet to be called.]]></description>
             <link>https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/</guid>
             <dc:creator><![CDATA[Chantelle Lee]]></dc:creator>
@@ -196,7 +204,6 @@
             <title><![CDATA[Emmanuel Macron Defends His Legacy]]></title>
             <link>https://time.com/article/2026/12/02/emmanuel-macron-interview/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/02/emmanuel-macron-interview/</guid>
-            <dc:creator><![CDATA[Vivienne Walt]]></dc:creator>
             <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3331,13 +3338,6 @@
             <link>https://time.com/article/2026/10/14/pope-leo-lung-cancer-what-to-know/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/14/pope-leo-lung-cancer-what-to-know/</guid>
             <dc:creator><![CDATA[Alice Park]]></dc:creator>
-            <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cornell Faces Pressure for Broader Reform After Faculty No-Confidence Vote]]></title>
-            <link>https://time.com/article/2026/10/14/cornell-community-reacts-to-fraternity-party-pause/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/14/cornell-community-reacts-to-fraternity-party-pause/</guid>
-            <dc:creator><![CDATA[Rebecca Schneid and Connor Greene]]></dc:creator>
             <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
