@@ -4,9 +4,9 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 19:42:11 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 01:37:40 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 06 Dec 2026 19:42:11 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 01:37:40 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress]]></title>
@@ -20,6 +20,13 @@
             <title><![CDATA[The Challenge Facing Lebanon’s Army as U.N. Peacekeepers Prepare to Leave]]></title>
             <link>https://time.com/article/2026/12/06/the-challenge-facing-lebanon-s-army-as-u-n-peacekeepers-prepare-to-leave/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/06/the-challenge-facing-lebanon-s-army-as-u-n-peacekeepers-prepare-to-leave/</guid>
+            <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu]]></title>
+            <link>https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/</guid>
+            <dc:creator><![CDATA[Gemma Fox]]></dc:creator>
             <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -39,7 +46,6 @@
             <title><![CDATA[Trump Names Michael Waltz as Next White House Press Secretary]]></title>
             <link>https://time.com/article/2026/12/05/trump-names-michael-waltz-as-next-white-house-press-secretary/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/05/trump-names-michael-waltz-as-next-white-house-press-secretary/</guid>
-            <dc:creator><![CDATA[T. Michelle Murphy]]></dc:creator>
             <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3328,13 +3334,6 @@
             <link>https://time.com/article/2026/10/14/how-to-respond-passive-aggressive-comment/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/14/how-to-respond-passive-aggressive-comment/</guid>
             <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
-            <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Marvel's 'VisionQuest': TV Review]]></title>
-            <link>https://time.com/article/2026/10/14/visionquest-review/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/14/visionquest-review/</guid>
-            <dc:creator><![CDATA[Judy Berman]]></dc:creator>
             <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
