@@ -4,10 +4,22 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 00:12:18 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 11:30:13 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 08 Dec 2026 00:12:18 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 11:30:13 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[NYC Subway Killing of Jacky Liang Spurs Calls For Harsh Punishment]]></title>
+            <link>https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/</guid>
+            <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Trump Says He’s ‘Entitled’ to Use TikTok Settlement to Pay for D.C. Projects]]></title>
+            <link>https://time.com/article/2026/12/08/trump-tiktok-settlement-fund-projects-washington-dc/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/08/trump-tiktok-settlement-fund-projects-washington-dc/</guid>
+            <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’]]></title>
             <link>https://time.com/article/2026/12/07/friendly-fire-incorrectly-targeted-us-defense-f-16-iran-war/</link>
@@ -65,7 +77,6 @@
             <title><![CDATA[The 10 Best Movie Performances of 2026]]></title>
             <link>https://time.com/article/2026/12/07/the-10-best-movie-performances-of-2026/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/07/the-10-best-movie-performances-of-2026/</guid>
-            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
             <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -73,6 +84,12 @@
             <link>https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/</guid>
             <dc:creator><![CDATA[Nik Popli]]></dc:creator>
+            <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Lawmakers Strike a Deal to Delay SNAP Changes: What to Know]]></title>
+            <link>https://time.com/article/2026/12/07/snap-food-assistance-delay-farm-bill/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/07/snap-food-assistance-delay-farm-bill/</guid>
             <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3313,25 +3330,6 @@
             <guid isPermaLink="true">https://time.com/article/2026/10/16/once-upon-a-time-in-harlem-review/</guid>
             <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
             <pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Unions Are the Key to America’s Cost of Living Crisis]]></title>
-            <link>https://time.com/article/2026/10/15/unions-are-the-key-to-america-s-cost-of-living-crisis/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/15/unions-are-the-key-to-america-s-cost-of-living-crisis/</guid>
-            <dc:creator><![CDATA[Liz Shuler]]></dc:creator>
-            <pubDate>Thu, 15 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What is Palestine Action? Sally Rooney Books Pulled Over Ties]]></title>
-            <link>https://time.com/article/2026/10/15/sally-rooney-palestine-action-uk-books/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/15/sally-rooney-palestine-action-uk-books/</guid>
-            <pubDate>Thu, 15 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Who Are the Houthis and Why Are They Attacking Saudi Arabia’s Airports?]]></title>
-            <link>https://time.com/article/2026/10/15/who-are-the-houthi-rebels-saudi-arabia-oil-airport-attacks/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/15/who-are-the-houthi-rebels-saudi-arabia-oil-airport-attacks/</guid>
-            <pubDate>Thu, 15 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
