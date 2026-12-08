@@ -4,9 +4,9 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 11:30:13 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 22:50:41 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 08 Dec 2026 11:30:13 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 22:50:41 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[NYC Subway Killing of Jacky Liang Spurs Calls For Harsh Punishment]]></title>
@@ -18,6 +18,51 @@
             <title><![CDATA[Trump Says He’s ‘Entitled’ to Use TikTok Settlement to Pay for D.C. Projects]]></title>
             <link>https://time.com/article/2026/12/08/trump-tiktok-settlement-fund-projects-washington-dc/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/08/trump-tiktok-settlement-fund-projects-washington-dc/</guid>
+            <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bad Bunny Is TIME’s 2026 Icon of the Year]]></title>
+            <description><![CDATA[Whether at the Super Bowl or Grammys, or on stages around the world, the singer held on to what makes him unique.]]></description>
+            <link>https://time.com/article/2026/12/08/icon-of-the-year-2026-bad-bunny/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/08/icon-of-the-year-2026-bad-bunny/</guid>
+            <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[White House Communications Director to Leave White House]]></title>
+            <link>https://time.com/article/2026/12/08/white-house-communication-director-announces-departure/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/08/white-house-communication-director-announces-departure/</guid>
+            <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Alexandria Ocasio-Cortez Announces 2028 Senate Bid for Schumer’s Seat]]></title>
+            <link>https://time.com/article/2026/12/08/aoc-bid-schumer-senate-seat/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/08/aoc-bid-schumer-senate-seat/</guid>
+            <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Zelensky Calls for Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid]]></title>
+            <link>https://time.com/article/2026/12/08/trump-threatens-pull-us-troops-cut-ukraine-aid-zelensky-response/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/08/trump-threatens-pull-us-troops-cut-ukraine-aid-zelensky-response/</guid>
+            <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here’s How It Would Work]]></title>
+            <link>https://time.com/article/2026/12/08/zohran-mamdani-unveils-tax-the-rich-proposal-here-s-how-it-would-work/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/08/zohran-mamdani-unveils-tax-the-rich-proposal-here-s-how-it-would-work/</guid>
+            <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Simplify Your Holiday To-Do List]]></title>
+            <link>https://time.com/article/2026/12/08/how-to-simplify-holiday-to-do-list/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/08/how-to-simplify-holiday-to-do-list/</guid>
+            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The 10 Best Nonfiction Books of 2026]]></title>
+            <link>https://time.com/article/2026/12/08/the-10-best-nonfiction-books-of-2026/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/08/the-10-best-nonfiction-books-of-2026/</guid>
+            <dc:creator><![CDATA[Lucy Feldman]]></dc:creator>
             <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -44,19 +89,21 @@
             <title><![CDATA[Senator Chris Murphy Posts First Video Since Stroke]]></title>
             <link>https://time.com/article/2026/12/07/senator-chris-murphy-posts-first-video-since-stroke/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/07/senator-chris-murphy-posts-first-video-since-stroke/</guid>
+            <dc:creator><![CDATA[Philip Elliott]]></dc:creator>
             <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[My Home Survived the Los Angeles Fires. I Still Feel Like I Can’t Go Back]]></title>
             <link>https://time.com/article/2026/12/07/my-home-survived-the-los-angeles-fires-i-still-feel-like-i-can-t-go-back/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/07/my-home-survived-the-los-angeles-fires-i-still-feel-like-i-can-t-go-back/</guid>
+            <dc:creator><![CDATA[Anita Ghazarian]]></dc:creator>
             <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Sienna Spiro Is TIME’s 2026 Breakthrough of the Year]]></title>
-            <description><![CDATA[With a Grammy nomination, a major tour, and a milestone hit single, the soulful singer has reason to have great expectations for the future.]]></description>
             <link>https://time.com/article/2026/12/07/breakthrough-of-the-year-2026-sienna-spiro/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/07/breakthrough-of-the-year-2026-sienna-spiro/</guid>
+            <dc:creator><![CDATA[Olivia-Anne Cleary]]></dc:creator>
             <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -93,6 +140,13 @@
             <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Paid Leave Is Childcare]]></title>
+            <link>https://time.com/article/2026/12/07/paid-leave-is-childcare/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/07/paid-leave-is-childcare/</guid>
+            <dc:creator><![CDATA[Reshma Saujani]]></dc:creator>
+            <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress]]></title>
             <link>https://time.com/article/2026/12/06/chuck-schumer-to-retire-in-2028-after-nearly-five-decades-in-congress/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/06/chuck-schumer-to-retire-in-2028-after-nearly-five-decades-in-congress/</guid>
@@ -123,6 +177,7 @@
             <title><![CDATA[Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran]]></title>
             <link>https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/</guid>
+            <dc:creator><![CDATA[Hamidreza Azizi]]></dc:creator>
             <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -207,6 +262,13 @@
             <link>https://time.com/article/2026/12/04/baaja-permitting-reform-climate-change/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/04/baaja-permitting-reform-climate-change/</guid>
             <dc:creator><![CDATA[Justin Worland]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Artist Pleading for a Pardon from Death Row]]></title>
+            <link>https://time.com/article/2026/12/04/the-artist-pleading-for-a-pardon-from-death-row/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/04/the-artist-pleading-for-a-pardon-from-death-row/</guid>
+            <dc:creator><![CDATA[Abigail Glasgow]]></dc:creator>
             <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3268,67 +3330,6 @@
             <title><![CDATA[School Shooting in Bend, Oregon: What to Know]]></title>
             <link>https://time.com/article/2026/10/16/bend-oregon-shooting-silver-rail-elementary-school/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/16/bend-oregon-shooting-silver-rail-elementary-school/</guid>
-            <pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Human Judgement Is the Most Powerful Technology in the AI Age]]></title>
-            <link>https://time.com/article/2026/10/16/human-judgement-is-the-most-powerful-technology-in-the-ai-age/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/16/human-judgement-is-the-most-powerful-technology-in-the-ai-age/</guid>
-            <dc:creator><![CDATA[Halla Tómasdóttir]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[12 Symptoms ENT Doctors Say Never to Ignore]]></title>
-            <link>https://time.com/article/2026/10/16/symptoms-ent-doctors-say-never-to-ignore/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/16/symptoms-ent-doctors-say-never-to-ignore/</guid>
-            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What to Know About the Blood Clot Sidelining Jalen Hurts]]></title>
-            <link>https://time.com/article/2026/10/16/jalen-hurts-superficial-blood-clot/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/16/jalen-hurts-superficial-blood-clot/</guid>
-            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Food-Waste Experts Waste Less]]></title>
-            <link>https://time.com/article/2026/10/16/13-habits-food-waste-experts-practice/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/16/13-habits-food-waste-experts-practice/</guid>
-            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Katie Zacharia Out as Trump's Press Secretary]]></title>
-            <link>https://time.com/article/2026/10/16/katie-zacharia-out-as-trump-s-press-secretary-after-1-briefing/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/16/katie-zacharia-out-as-trump-s-press-secretary-after-1-briefing/</guid>
-            <pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Carney Says U.S. Is Trying to ‘Break’ Canada]]></title>
-            <link>https://time.com/article/2026/10/16/trump-canada-trump-annexation-threat-carney-canada-separatist-referendum-warning/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/16/trump-canada-trump-annexation-threat-carney-canada-separatist-referendum-warning/</guid>
-            <pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Billionaires Are the Symptom, Not the Disease]]></title>
-            <link>https://time.com/article/2026/10/16/billionaires-are-the-symptom-not-the-disease/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/16/billionaires-are-the-symptom-not-the-disease/</guid>
-            <dc:creator><![CDATA[Christopher Marquis]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why is France Burning?]]></title>
-            <link>https://time.com/article/2026/10/16/france-student-protests-macron/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/16/france-student-protests-macron/</guid>
-            <dc:creator><![CDATA[Nicholas Bequelin]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA['Once Upon a Time in Harlem' Is One of the Great Documentaries of the Year]]></title>
-            <link>https://time.com/article/2026/10/16/once-upon-a-time-in-harlem-review/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/16/once-upon-a-time-in-harlem-review/</guid>
-            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
             <pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
