@@ -4,10 +4,63 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 07:22:38 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 22:57:08 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 09 Dec 2026 07:22:38 GMT</pubDate>
+        <pubDate>Wed, 09 Dec 2026 22:57:08 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Jalen Brunson Is TIME’s 2026 Athlete of the Year]]></title>
+            <description><![CDATA[In leading the New York Knicks to their first championship in 53 years, he brought joy to basketball fans across the city and around the world.]]></description>
+            <link>https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/</guid>
+            <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Fed Raises Interest Rates Despite Trump’s Call for a Cut]]></title>
+            <link>https://time.com/article/2026/12/09/trump-federal-reserve-rate-hike-kevin-warsh-inflation/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/09/trump-federal-reserve-rate-hike-kevin-warsh-inflation/</guid>
+            <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials]]></title>
+            <link>https://time.com/article/2026/12/09/houthis-strike-skyscraper-in-riyadh-injuring-at-least-13-say-saudi-officials/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/09/houthis-strike-skyscraper-in-riyadh-injuring-at-least-13-say-saudi-officials/</guid>
+            <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What to Know About the Last Two Uncalled House Races]]></title>
+            <link>https://time.com/article/2026/12/09/midterm-elections-louisiana-house-runoffs/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/09/midterm-elections-louisiana-house-runoffs/</guid>
+            <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Tell Someone Their Plus-One Isn’t Invited]]></title>
+            <link>https://time.com/article/2026/12/09/how-to-tell-someone-plus-one-isnt-invited/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/09/how-to-tell-someone-plus-one-isnt-invited/</guid>
+            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
+            <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The War on Abortion Pills Is Making Miscarriages More Dangerous]]></title>
+            <link>https://time.com/article/2026/12/09/war-on-abortion-pills-is-making-miscarriages-more-dangerous/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/09/war-on-abortion-pills-is-making-miscarriages-more-dangerous/</guid>
+            <dc:creator><![CDATA[Alana Semuels]]></dc:creator>
+            <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Review: 'Dune: Part Three']]></title>
+            <link>https://time.com/article/2026/12/09/dune-part-three-review/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/09/dune-part-three-review/</guid>
+            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
+            <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AI Could Create Jobs or Destroy Them. What if it’s Both?]]></title>
+            <link>https://time.com/article/2026/12/09/ai-could-create-jobs-or-destroy-them-what-if-it-is-both-/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/09/ai-could-create-jobs-or-destroy-them-what-if-it-is-both-/</guid>
+            <dc:creator><![CDATA[Rachel Lipson]]></dc:creator>
+            <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[NYC Subway Killing of Jacky Liang Spurs Calls For Harsh Punishment]]></title>
             <link>https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/</link>
@@ -22,9 +75,9 @@
         </item>
         <item>
             <title><![CDATA[Bad Bunny Is TIME’s 2026 Icon of the Year]]></title>
-            <description><![CDATA[Whether at the Super Bowl or Grammys, or on stages around the world, the singer held on to what makes him unique.]]></description>
             <link>https://time.com/article/2026/12/08/icon-of-the-year-2026-bad-bunny/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/08/icon-of-the-year-2026-bad-bunny/</guid>
+            <dc:creator><![CDATA[Andrew R. Chow]]></dc:creator>
             <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -55,6 +108,7 @@
             <title><![CDATA[How to Simplify Your Holiday To-Do List]]></title>
             <link>https://time.com/article/2026/12/08/how-to-simplify-holiday-to-do-list/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/08/how-to-simplify-holiday-to-do-list/</guid>
+            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
             <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -76,6 +130,13 @@
             <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[NASA Space Telescope Reveals a Dazzling Look at our Galaxy]]></title>
+            <description><![CDATA[The new images peer into deep space]]></description>
+            <link>https://time.com/article/2026/12/08/nasa-nancy-grace-roman-space-telescope-images/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/08/nasa-nancy-grace-roman-space-telescope-images/</guid>
+            <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’]]></title>
             <link>https://time.com/article/2026/12/07/friendly-fire-incorrectly-targeted-us-defense-f-16-iran-war/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/07/friendly-fire-incorrectly-targeted-us-defense-f-16-iran-war/</guid>
@@ -84,9 +145,9 @@
         </item>
         <item>
             <title><![CDATA[Nathan Fielder Is TIME’s 2026 Entertainer of the Year]]></title>
-            <description><![CDATA[His revolutionary documentary ‘You Can See Everything’ got the world talking—and not just about scrambled eggs.]]></description>
             <link>https://time.com/article/2026/12/07/entertainer-of-the-year-2026-nathan-fielder/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/07/entertainer-of-the-year-2026-nathan-fielder/</guid>
+            <dc:creator><![CDATA[Belinda Luscombe]]></dc:creator>
             <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -113,6 +174,7 @@
             <title><![CDATA[Sienna Spiro Is TIME’s 2026 Breakthrough of the Year]]></title>
             <link>https://time.com/article/2026/12/07/breakthrough-of-the-year-2026-sienna-spiro/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/07/breakthrough-of-the-year-2026-sienna-spiro/</guid>
+            <dc:creator><![CDATA[Olivia-Anne Cleary]]></dc:creator>
             <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -243,7 +305,6 @@
             <title><![CDATA[The 10 Best Albums of 2026]]></title>
             <link>https://time.com/article/2026/12/04/the-10-best-albums-of-2026/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/04/the-10-best-albums-of-2026/</guid>
-            <dc:creator><![CDATA[Jenn Pelly]]></dc:creator>
             <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3268,66 +3329,6 @@
             <guid isPermaLink="true">https://time.com/article/2026/10/19/midterm-ad-spending-has-surpassed-10b-where-is-the-money-coming-from-/</guid>
             <dc:creator><![CDATA[Connor Greene]]></dc:creator>
             <pubDate>Mon, 19 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Jalen Hurts Has Deep Vein Thrombosis and Blood Clots in His Lungs]]></title>
-            <link>https://time.com/article/2026/10/19/jalen-hurts-dvt-blood-clots-lungs/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/19/jalen-hurts-dvt-blood-clots-lungs/</guid>
-            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
-            <pubDate>Mon, 19 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Hepatitis B Cases Could Surge Under New Vaccine Guidelines, Study Finds]]></title>
-            <link>https://time.com/article/2026/10/19/hepatitis-b-vaccine-recommendations-study/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/19/hepatitis-b-vaccine-recommendations-study/</guid>
-            <dc:creator><![CDATA[Veronique Greenwood]]></dc:creator>
-            <pubDate>Mon, 19 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump’s Golf Course Renovations Face a Growing Legal Fight]]></title>
-            <link>https://time.com/article/2026/10/19/trump-says-dc-golf-course-renovation-will-move-forward-despite-judge-s-order/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/19/trump-says-dc-golf-course-renovation-will-move-forward-despite-judge-s-order/</guid>
-            <pubDate>Mon, 19 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Exclusive: Documents Show How Israel Steered Qatari Payments to Gaza]]></title>
-            <link>https://time.com/article/2026/10/18/exclusive-israel-qatar-payments-to-gaza/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/18/exclusive-israel-qatar-payments-to-gaza/</guid>
-            <dc:creator><![CDATA[Eric Cortellessa]]></dc:creator>
-            <pubDate>Sun, 18 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[4 Dead in ‘Violent’ Fire at a Canadian Military Base]]></title>
-            <link>https://time.com/article/2026/10/18/what-to-know-about-the-deadly-fire-at-a-canadian-military-base/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/18/what-to-know-about-the-deadly-fire-at-a-canadian-military-base/</guid>
-            <pubDate>Sun, 18 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why Aren’t We Teaching Every Student CPR?]]></title>
-            <link>https://time.com/article/2026/10/18/why-aren-t-we-teaching-every-student-cpr/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/18/why-aren-t-we-teaching-every-student-cpr/</guid>
-            <dc:creator><![CDATA[Meng Yang]]></dc:creator>
-            <pubDate>Sun, 18 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Family Matters: The Secret History Behind Why Vincent van Gogh Cut Off His Ear]]></title>
-            <link>https://time.com/article/2026/10/17/family-matters-the-secret-history-behind-why-vincent-van-gogh-cut-off-his-ear/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/17/family-matters-the-secret-history-behind-why-vincent-van-gogh-cut-off-his-ear/</guid>
-            <pubDate>Sat, 17 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Climate Story Hiding in Plain Sight in the Global Economy]]></title>
-            <link>https://time.com/article/2026/10/17/climate-change-global-economy/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/17/climate-change-global-economy/</guid>
-            <dc:creator><![CDATA[Justin Worland]]></dc:creator>
-            <pubDate>Sat, 17 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What Trump’s Waiver of New Russia Sanctions Means for Ukraine]]></title>
-            <link>https://time.com/article/2026/10/17/what-trump-s-waiver-of-new-russia-sanctions-means-for-ukraine/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/17/what-trump-s-waiver-of-new-russia-sanctions-means-for-ukraine/</guid>
-            <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
-            <pubDate>Sat, 17 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
