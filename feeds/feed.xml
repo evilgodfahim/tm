@@ -4,10 +4,24 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 22:57:08 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 11:00:29 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 09 Dec 2026 22:57:08 GMT</pubDate>
+        <pubDate>Thu, 10 Dec 2026 11:00:29 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA['The Murder of JonBenét Ramsey': TV Review]]></title>
+            <link>https://time.com/article/2026/12/10/murder-of-jonbenet-ramsey-review-netflix/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/10/murder-of-jonbenet-ramsey-review-netflix/</guid>
+            <dc:creator><![CDATA[Judy Berman]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Nathan Fielder Questions if There Is an Authentic Self]]></title>
+            <link>https://time.com/article/2026/12/10/nathan-fielder-a-year-in-time/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/10/nathan-fielder-a-year-in-time/</guid>
+            <dc:creator><![CDATA[Charlotte Hu]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Jalen Brunson Is TIME’s 2026 Athlete of the Year]]></title>
             <description><![CDATA[In leading the New York Knicks to their first championship in 53 years, he brought joy to basketball fans across the city and around the world.]]></description>
@@ -59,6 +73,13 @@
             <link>https://time.com/article/2026/12/09/ai-could-create-jobs-or-destroy-them-what-if-it-is-both-/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/09/ai-could-create-jobs-or-destroy-them-what-if-it-is-both-/</guid>
             <dc:creator><![CDATA[Rachel Lipson]]></dc:creator>
+            <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bad Bunny Is Still Surprised by His Success]]></title>
+            <link>https://time.com/article/2026/12/09/bad-bunny-a-year-in-time-icon/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/09/bad-bunny-a-year-in-time-icon/</guid>
+            <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
             <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3307,27 +3328,6 @@
             <link>https://time.com/article/2026/10/19/ramaswamy-struggles-in-ohio-race-once-seen-as-a-sure-thing/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/19/ramaswamy-struggles-in-ohio-race-once-seen-as-a-sure-thing/</guid>
             <dc:creator><![CDATA[Philip Elliott]]></dc:creator>
-            <pubDate>Mon, 19 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[France Imposes Partial Curfews After Police 'Lost Control' of Protests]]></title>
-            <link>https://time.com/article/2026/10/19/how-protests-in-france-europe-spiraled-out-of-control/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/19/how-protests-in-france-europe-spiraled-out-of-control/</guid>
-            <dc:creator><![CDATA[Tiago Ventura]]></dc:creator>
-            <pubDate>Mon, 19 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump Endorses Netanyahu Days Before Election]]></title>
-            <link>https://time.com/article/2026/10/19/trump-netanyahu-israel-election-endorsement/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/19/trump-netanyahu-israel-election-endorsement/</guid>
-            <pubDate>Mon, 19 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Midterm Ad Spending Has Surpassed $10B. Where Is the Money Coming From?]]></title>
-            <description><![CDATA[Super PACs and billionaires are fueling record political ad spending in 2026, with competitive Senate races drawing hundreds of millions of dollars.]]></description>
-            <link>https://time.com/article/2026/10/19/midterm-ad-spending-has-surpassed-10b-where-is-the-money-coming-from-/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/19/midterm-ad-spending-has-surpassed-10b-where-is-the-money-coming-from-/</guid>
-            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
             <pubDate>Mon, 19 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
