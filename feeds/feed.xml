@@ -4,15 +4,50 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 11 Dec 2026 04:15:07 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 21:36:14 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 11 Dec 2026 04:15:07 GMT</pubDate>
+        <pubDate>Fri, 11 Dec 2026 21:36:14 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Apple's Tell-All Doc 'Timberlake,' Reviewed]]></title>
             <link>https://time.com/article/2026/12/11/timberlake-review-apple/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/11/timberlake-review-apple/</guid>
             <dc:creator><![CDATA[Judy Berman]]></dc:creator>
+            <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Growing Threat of Measles During Pregnancy]]></title>
+            <link>https://time.com/article/2026/12/11/the-growing-threat-of-measles-during-pregnancy/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/11/the-growing-threat-of-measles-during-pregnancy/</guid>
+            <dc:creator><![CDATA[Alice Park]]></dc:creator>
+            <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The 10 Best Fiction Books of 2026]]></title>
+            <link>https://time.com/article/2026/12/11/the-10-best-fiction-books-of-2026/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/11/the-10-best-fiction-books-of-2026/</guid>
+            <dc:creator><![CDATA[Lucy Feldman]]></dc:creator>
+            <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Review: Julianne Moore in 'The Debut']]></title>
+            <link>https://time.com/article/2026/12/11/the-debut-review/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/11/the-debut-review/</guid>
+            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
+            <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AI Data Center Pollution Is Visible from Space]]></title>
+            <link>https://time.com/article/2026/12/11/spacex-ai-data-center-pollution-study/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/11/spacex-ai-data-center-pollution-study/</guid>
+            <dc:creator><![CDATA[Jeffrey Kluger]]></dc:creator>
+            <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[El Niño is Giving Companies a Preview of a 2°C World]]></title>
+            <link>https://time.com/article/2026/12/11/el-nino-2C-climate-business-response/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/11/el-nino-2C-climate-business-response/</guid>
+            <dc:creator><![CDATA[Justin Worland]]></dc:creator>
             <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3296,39 +3331,6 @@
             <link>https://time.com/article/2026/10/21/governor-races-to-watch-in-the-midterms/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/21/governor-races-to-watch-in-the-midterms/</guid>
             <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why Satire Is No Laughing Matter]]></title>
-            <link>https://time.com/article/2026/10/20/sacha-baron-cohen-on-satire/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/20/sacha-baron-cohen-on-satire/</guid>
-            <dc:creator><![CDATA[Sacha Baron Cohen]]></dc:creator>
-            <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA['Phony' Is Something New on TV: Review]]></title>
-            <link>https://time.com/article/2026/10/20/phony-review-hulu/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/20/phony-review-hulu/</guid>
-            <dc:creator><![CDATA[Judy Berman]]></dc:creator>
-            <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh’s Vital Garment Industry Struggles Amid Global Energy Crunch]]></title>
-            <link>https://time.com/article/2026/10/20/bangladesh-s-vital-garment-industry-struggles-amid-global-energy-crunch/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/20/bangladesh-s-vital-garment-industry-struggles-amid-global-energy-crunch/</guid>
-            <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump Open to ‘Denuclearization’ Summit with Putin and Xi]]></title>
-            <link>https://time.com/article/2026/10/20/trump-summit-putin-xi-russia-china-ukraine-nuclear-weapons/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/20/trump-summit-putin-xi-russia-china-ukraine-nuclear-weapons/</guid>
-            <dc:creator><![CDATA[Chad de Guzman]]></dc:creator>
-            <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Vance Declines to Endorse Netanyahu for Re-Election, Breaking With Trump]]></title>
-            <link>https://time.com/article/2026/10/20/vance-netanyahu-endorsement-trump-israeli-elections/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/20/vance-netanyahu-endorsement-trump-israeli-elections/</guid>
-            <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
