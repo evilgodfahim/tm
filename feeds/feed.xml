@@ -4,10 +4,17 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 10 Dec 2026 11:00:29 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 04:15:07 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 10 Dec 2026 11:00:29 GMT</pubDate>
+        <pubDate>Fri, 11 Dec 2026 04:15:07 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Apple's Tell-All Doc 'Timberlake,' Reviewed]]></title>
+            <link>https://time.com/article/2026/12/11/timberlake-review-apple/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/11/timberlake-review-apple/</guid>
+            <dc:creator><![CDATA[Judy Berman]]></dc:creator>
+            <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA['The Murder of JonBenét Ramsey': TV Review]]></title>
             <link>https://time.com/article/2026/12/10/murder-of-jonbenet-ramsey-review-netflix/</link>
@@ -23,8 +30,42 @@
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Dario Amodei Is TIME’s 2026 Person of the Year]]></title>
+            <description><![CDATA[The Anthropic CEO is steering a powerful technology poised to change the planet]]></description>
+            <link>https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/</guid>
+            <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why Dario Amodei Is TIME’s 2026 Person of the Year]]></title>
+            <description><![CDATA[TIME’s editor-in-chief explains why we chose Dario Amodei as the 2026 Person of the Year.]]></description>
+            <link>https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/</guid>
+            <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?]]></title>
+            <link>https://time.com/article/2026/12/10/new-covid-variant-pj21/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/10/new-covid-variant-pj21/</guid>
+            <dc:creator><![CDATA[Dominique Mosbergen]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The True Story Behind 'The Murder of JonBenét Ramsey']]></title>
+            <link>https://time.com/article/2026/12/10/the-murder-of-jonbenet-ramsey-netflix-true-story/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/10/the-murder-of-jonbenet-ramsey-netflix-true-story/</guid>
+            <dc:creator><![CDATA[Isadora Wandermurem]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Behind the Scenes of TIME’s 2026 Person of the Year Issue]]></title>
+            <link>https://time.com/article/2026/12/10/person-of-the-year-2026-editors-letter/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/10/person-of-the-year-2026-editors-letter/</guid>
+            <dc:creator><![CDATA[Sam Jacobs]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Jalen Brunson Is TIME’s 2026 Athlete of the Year]]></title>
-            <description><![CDATA[In leading the New York Knicks to their first championship in 53 years, he brought joy to basketball fans across the city and around the world.]]></description>
             <link>https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/</guid>
             <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
@@ -83,6 +124,13 @@
             <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[How Christmas Became a Brand That Controls the Calendar]]></title>
+            <link>https://time.com/article/2026/12/09/how-christmas-became-a-brand-that-controls-the-calendar/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/09/how-christmas-became-a-brand-that-controls-the-calendar/</guid>
+            <dc:creator><![CDATA[Debbie Millman]]></dc:creator>
+            <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[NYC Subway Killing of Jacky Liang Spurs Calls For Harsh Punishment]]></title>
             <link>https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/</guid>
@@ -98,7 +146,6 @@
             <title><![CDATA[Bad Bunny Is TIME’s 2026 Icon of the Year]]></title>
             <link>https://time.com/article/2026/12/08/icon-of-the-year-2026-bad-bunny/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/08/icon-of-the-year-2026-bad-bunny/</guid>
-            <dc:creator><![CDATA[Andrew R. Chow]]></dc:creator>
             <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -158,6 +205,13 @@
             <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Climate Action Can Make the American Dream More Affordable]]></title>
+            <link>https://time.com/article/2026/12/08/climate-action-can-make-the-american-dream-more-affordable/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/08/climate-action-can-make-the-american-dream-more-affordable/</guid>
+            <dc:creator><![CDATA[Tonya Allen]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Defense Department Drops ‘Friendly Fire’ Term After U.S. Fighter Jet ‘Incorrectly Targeted’]]></title>
             <link>https://time.com/article/2026/12/07/friendly-fire-incorrectly-targeted-us-defense-f-16-iran-war/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/07/friendly-fire-incorrectly-targeted-us-defense-f-16-iran-war/</guid>
@@ -168,7 +222,6 @@
             <title><![CDATA[Nathan Fielder Is TIME’s 2026 Entertainer of the Year]]></title>
             <link>https://time.com/article/2026/12/07/entertainer-of-the-year-2026-nathan-fielder/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/07/entertainer-of-the-year-2026-nathan-fielder/</guid>
-            <dc:creator><![CDATA[Belinda Luscombe]]></dc:creator>
             <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -195,7 +248,6 @@
             <title><![CDATA[Sienna Spiro Is TIME’s 2026 Breakthrough of the Year]]></title>
             <link>https://time.com/article/2026/12/07/breakthrough-of-the-year-2026-sienna-spiro/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/07/breakthrough-of-the-year-2026-sienna-spiro/</guid>
-            <dc:creator><![CDATA[Olivia-Anne Cleary]]></dc:creator>
             <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3277,58 +3329,6 @@
             <link>https://time.com/article/2026/10/20/vance-netanyahu-endorsement-trump-israeli-elections/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/20/vance-netanyahu-endorsement-trump-israeli-elections/</guid>
             <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Alberta Voted to Stay in Canada. That Doesn’t Quite Settle the Separatist Debate]]></title>
-            <link>https://time.com/article/2026/10/20/alberta-voted-to-stay-in-canada-that-doesn-t-quite-settle-the-separatist-debate/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/20/alberta-voted-to-stay-in-canada-that-doesn-t-quite-settle-the-separatist-debate/</guid>
-            <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Europe Braces for a Russian Winter]]></title>
-            <link>https://time.com/article/2026/10/20/ukraine-putin-europe-winter-war/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/20/ukraine-putin-europe-winter-war/</guid>
-            <dc:creator><![CDATA[Ian Bremmer]]></dc:creator>
-            <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why You Should Turn Your Walk Into a Color Hunt]]></title>
-            <link>https://time.com/article/2026/10/20/how-to-take-a-color-walk/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/20/how-to-take-a-color-walk/</guid>
-            <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[AI Safety and Cybersecurity Should Be Allies. Instead, They're at Odds]]></title>
-            <link>https://time.com/article/2026/10/20/ai-safety-cybersecurity/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/20/ai-safety-cybersecurity/</guid>
-            <dc:creator><![CDATA[Harry Booth]]></dc:creator>
-            <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What Chair Yoga Can Do for Your Body]]></title>
-            <link>https://time.com/article/2026/10/20/what-chair-yoga-can-do-for-your-body/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/20/what-chair-yoga-can-do-for-your-body/</guid>
-            <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Who Will Benefit From the AI Revolution?]]></title>
-            <link>https://time.com/article/2026/10/19/who-will-benefit-from-the-ai-revolution-/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/19/who-will-benefit-from-the-ai-revolution-/</guid>
-            <dc:creator><![CDATA[David Miliband]]></dc:creator>
-            <pubDate>Mon, 19 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How the Fallout From an ICE Raid in Idaho Could Expand]]></title>
-            <link>https://time.com/article/2026/10/19/ICE-immiration-raid-Wilder-Idaho-warrant-FBI-ACLU/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/19/ICE-immiration-raid-Wilder-Idaho-warrant-FBI-ACLU/</guid>
-            <pubDate>Mon, 19 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ramaswamy Facing Tougher Fight Than Expected in Ohio]]></title>
-            <link>https://time.com/article/2026/10/19/ramaswamy-struggles-in-ohio-race-once-seen-as-a-sure-thing/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/19/ramaswamy-struggles-in-ohio-race-once-seen-as-a-sure-thing/</guid>
-            <dc:creator><![CDATA[Philip Elliott]]></dc:creator>
-            <pubDate>Mon, 19 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
