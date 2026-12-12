@@ -4,9 +4,9 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 11 Dec 2026 21:36:14 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 11:38:23 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 11 Dec 2026 21:36:14 GMT</pubDate>
+        <pubDate>Sat, 12 Dec 2026 11:38:23 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Apple's Tell-All Doc 'Timberlake,' Reviewed]]></title>
@@ -48,6 +48,13 @@
             <link>https://time.com/article/2026/12/11/el-nino-2C-climate-business-response/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/11/el-nino-2C-climate-business-response/</guid>
             <dc:creator><![CDATA[Justin Worland]]></dc:creator>
+            <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The History Behind Netflix's K-Drama 'Tantara']]></title>
+            <link>https://time.com/article/2026/12/11/the-history-behind-netflix-s-k-drama-i-tantara-i-/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/11/the-history-behind-netflix-s-k-drama-i-tantara-i-/</guid>
+            <dc:creator><![CDATA[Kayti Burt]]></dc:creator>
             <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3324,12 +3331,6 @@
             <link>https://time.com/article/2026/10/21/un-emissions-gap-report-what-to-know/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/21/un-emissions-gap-report-what-to-know/</guid>
             <dc:creator><![CDATA[Simmone Shah]]></dc:creator>
-            <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[7 Key Governor Races to Watch in the Midterms]]></title>
-            <link>https://time.com/article/2026/10/21/governor-races-to-watch-in-the-midterms/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/21/governor-races-to-watch-in-the-midterms/</guid>
             <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
