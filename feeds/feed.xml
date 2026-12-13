@@ -4,10 +4,37 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 11:38:23 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 03:35:53 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 12 Dec 2026 11:38:23 GMT</pubDate>
+        <pubDate>Sun, 13 Dec 2026 03:35:53 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Trump Signs Stopgap Funding Bill to Prevent Government Shutdown]]></title>
+            <description><![CDATA[The measure averts a holiday shutdown and sets up another funding fight in March, when Democrats will control Congress.]]></description>
+            <link>https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/</guid>
+            <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
+            <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems]]></title>
+            <link>https://time.com/article/2026/12/12/maryland-s-cyber-emergency-highlights-a-growing-threat-to-government-systems/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/12/maryland-s-cyber-emergency-highlights-a-growing-threat-to-government-systems/</guid>
+            <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
+            <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping]]></title>
+            <link>https://time.com/article/2026/12/12/red-sea-rising-the-houthi-challenge-to-saudi-arabia-the-gulf-and-global-shipping/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/12/red-sea-rising-the-houthi-challenge-to-saudi-arabia-the-gulf-and-global-shipping/</guid>
+            <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai]]></title>
+            <link>https://time.com/article/2026/12/12/time100-next-india-toasts/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/12/time100-next-india-toasts/</guid>
+            <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Apple's Tell-All Doc 'Timberlake,' Reviewed]]></title>
             <link>https://time.com/article/2026/12/11/timberlake-review-apple/</link>
@@ -58,6 +85,12 @@
             <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[How Canada’s New Foreign Policy Strategy Aims to Reduce Reliance on U.S.]]></title>
+            <link>https://time.com/article/2026/12/11/canada-new-foreign-policy-strategy-reduce-reliance-united-states/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/11/canada-new-foreign-policy-strategy-reduce-reliance-united-states/</guid>
+            <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA['The Murder of JonBenét Ramsey': TV Review]]></title>
             <link>https://time.com/article/2026/12/10/murder-of-jonbenet-ramsey-review-netflix/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/10/murder-of-jonbenet-ramsey-review-netflix/</guid>
@@ -73,9 +106,9 @@
         </item>
         <item>
             <title><![CDATA[Dario Amodei Is TIME’s 2026 Person of the Year]]></title>
-            <description><![CDATA[The Anthropic CEO is steering a powerful technology poised to change the planet]]></description>
             <link>https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/</guid>
+            <dc:creator><![CDATA[Billy Perrigo]]></dc:creator>
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -104,6 +137,12 @@
             <link>https://time.com/article/2026/12/10/person-of-the-year-2026-editors-letter/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/10/person-of-the-year-2026-editors-letter/</guid>
             <dc:creator><![CDATA[Sam Jacobs]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why Iran Has Ordered Two Shutdowns in a Week]]></title>
+            <link>https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak/</guid>
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3288,49 +3327,6 @@
             <link>https://time.com/article/2026/10/21/invasive-species-on-the-menu/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/21/invasive-species-on-the-menu/</guid>
             <dc:creator><![CDATA[Victoria Malloy]]></dc:creator>
-            <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What to Say When Someone Cuts in Line]]></title>
-            <link>https://time.com/article/2026/10/21/what-to-say-someone-cuts-in-line/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/21/what-to-say-someone-cuts-in-line/</guid>
-            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
-            <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Some Rectal Cancer Patients May Be Able to Skip Surgery, Chemo, and Radiation]]></title>
-            <link>https://time.com/article/2026/10/21/fda-approved-immunotherapy-rectal-cancer-patients-avoid-surgery-chemotherapy-radiation/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/21/fda-approved-immunotherapy-rectal-cancer-patients-avoid-surgery-chemotherapy-radiation/</guid>
-            <dc:creator><![CDATA[Alice Park]]></dc:creator>
-            <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA['Stanford Prison Experiment's' Gender Trouble]]></title>
-            <link>https://time.com/article/2026/10/21/new-stanford-prison-experiment-women/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/21/new-stanford-prison-experiment-women/</guid>
-            <dc:creator><![CDATA[Judy Berman]]></dc:creator>
-            <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Elena Kagan Says the Supreme Court Is Undermining Voting Rights]]></title>
-            <description><![CDATA[The liberal justice says the conservative majority’s rulings have weakened democracy. Here’s how those decisions affect the midterms—and what Congress could do in response.]]></description>
-            <link>https://time.com/article/2026/10/21/ahead-of-the-midterms-elena-kagan-says-the-supreme-court-is-undermining-voting-rights/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/21/ahead-of-the-midterms-elena-kagan-says-the-supreme-court-is-undermining-voting-rights/</guid>
-            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
-            <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA['We Now Deserve to Lose': Ramaswamy Ad Deepens GOP Panic in Ohio]]></title>
-            <link>https://time.com/article/2026/10/21/ramaswamy-s-ad-of-acton-s-estranged-mom-jolts-ohio-races-across-the-ballot/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/21/ramaswamy-s-ad-of-acton-s-estranged-mom-jolts-ohio-races-across-the-ballot/</guid>
-            <dc:creator><![CDATA[Philip Elliott]]></dc:creator>
-            <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Five Facts To Know From The U.N.'s Major Emissions Report]]></title>
-            <link>https://time.com/article/2026/10/21/un-emissions-gap-report-what-to-know/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/21/un-emissions-gap-report-what-to-know/</guid>
-            <dc:creator><![CDATA[Simmone Shah]]></dc:creator>
             <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
