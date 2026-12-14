@@ -4,15 +4,30 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 18:41:07 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 08:24:37 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 13 Dec 2026 18:41:07 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 08:24:37 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored]]></title>
             <link>https://time.com/article/2026/12/13/judge-blocks-trump-s-plans-for-d-c-golf-course-orders-operations-restored/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/13/judge-blocks-trump-s-plans-for-d-c-golf-course-orders-operations-restored/</guid>
             <dc:creator><![CDATA[Rebecca Schneid and T. Michelle Murphy]]></dc:creator>
+            <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[JD Vance Has a Warning for America’s CEOs: Share the Wealth or Risk Socialism]]></title>
+            <description><![CDATA[Ahead of the G20, the Vice President urged business leaders to give workers a greater stake in corporate success.]]></description>
+            <link>https://time.com/article/2026/12/13/jd-vance-has-a-warning-for-america-s-ceos-share-the-wealth-or-risk-socialism/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/13/jd-vance-has-a-warning-for-america-s-ceos-share-the-wealth-or-risk-socialism/</guid>
+            <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
+            <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The False Promise of Period Tracking Apps for Women Athletes]]></title>
+            <link>https://time.com/article/2026/12/13/the-false-promise-of-period-tracking-apps-for-women-athletes/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/13/the-false-promise-of-period-tracking-apps-for-women-athletes/</guid>
+            <dc:creator><![CDATA[Meredith Reiches and Sarah S. Richardson]]></dc:creator>
             <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -23,10 +38,8 @@
         </item>
         <item>
             <title><![CDATA[Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems]]></title>
-            <description><![CDATA[Cyberattacks have disrupted unemployment portals, while a separate security incident affected health insurance marketplaces.]]></description>
             <link>https://time.com/article/2026/12/12/maryland-s-cyber-emergency-highlights-a-growing-threat-to-government-systems/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/12/maryland-s-cyber-emergency-highlights-a-growing-threat-to-government-systems/</guid>
-            <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
             <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -112,14 +125,13 @@
         </item>
         <item>
             <title><![CDATA[Dario Amodei Is TIME’s 2026 Person of the Year]]></title>
+            <description><![CDATA[The Anthropic CEO is steering a powerful technology poised to change the planet]]></description>
             <link>https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/</guid>
-            <dc:creator><![CDATA[Billy Perrigo]]></dc:creator>
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Why Dario Amodei Is TIME’s 2026 Person of the Year]]></title>
-            <description><![CDATA[TIME’s editor-in-chief explains why we chose Dario Amodei as the 2026 Person of the Year.]]></description>
             <link>https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/</guid>
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
@@ -142,7 +154,6 @@
             <title><![CDATA[Behind the Scenes of TIME’s 2026 Person of the Year Issue]]></title>
             <link>https://time.com/article/2026/12/10/person-of-the-year-2026-editors-letter/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/10/person-of-the-year-2026-editors-letter/</guid>
-            <dc:creator><![CDATA[Sam Jacobs]]></dc:creator>
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3312,20 +3323,6 @@
             <title><![CDATA[Russia Releases Imprisoned American Man as Trump Envoy Meets With Putin]]></title>
             <link>https://time.com/article/2026/10/21/russia-releases-imprisoned-american-stephen-hubbard-trump-putin-witkoff-deal/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/21/russia-releases-imprisoned-american-stephen-hubbard-trump-putin-witkoff-deal/</guid>
-            <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump Keeps Promising Cash on the Campaign Trail]]></title>
-            <link>https://time.com/article/2026/10/21/trump-cash-campaign-promises-history-midterm-elections-republicans/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/21/trump-cash-campaign-promises-history-midterm-elections-republicans/</guid>
-            <dc:creator><![CDATA[Chad de Guzman]]></dc:creator>
-            <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[U.S. Midterms Loom Over a Deadlock Between Trump and Tehran]]></title>
-            <link>https://time.com/article/2026/10/21/trump-iran-war-midterm-elections-deadlock/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/21/trump-iran-war-midterm-elections-deadlock/</guid>
-            <dc:creator><![CDATA[Ali Vaez]]></dc:creator>
             <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
