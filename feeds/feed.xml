@@ -4,10 +4,51 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 14 Dec 2026 08:24:37 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 05:55:51 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 14 Dec 2026 08:24:37 GMT</pubDate>
+        <pubDate>Tue, 15 Dec 2026 05:55:51 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion at G20]]></title>
+            <description><![CDATA[President Trump’s decision to invite Russia's Putin to participate in the G20 summit but not Ukraine's Zelensky has stirred debate.]]></description>
+            <link>https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/</guid>
+            <dc:creator><![CDATA[Olivia-Anne Cleary and Tiago Ventura]]></dc:creator>
+            <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[New Israeli Government Makes First Moves as Far-Right Riots]]></title>
+            <link>https://time.com/article/2026/12/14/israel-new-government-eisenkot-netanyahu-protests-oct-7-inquiry/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/14/israel-new-government-eisenkot-netanyahu-protests-oct-7-inquiry/</guid>
+            <dc:creator><![CDATA[Miranda Jeyaretnam]]></dc:creator>
+            <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What Is the 'Mystery Virus' That's Going Around?]]></title>
+            <link>https://time.com/article/2026/12/14/mystery-virus-going-around/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/14/mystery-virus-going-around/</guid>
+            <dc:creator><![CDATA[Alice Park]]></dc:creator>
+            <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What to Know About the Deadly Earthquake in China]]></title>
+            <link>https://time.com/article/2026/12/14/earthquake-china-magnitude-death-toll-how-to-help/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/14/earthquake-china-magnitude-death-toll-how-to-help/</guid>
+            <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[America Must Reckon With Its Islamophobia]]></title>
+            <link>https://time.com/article/2026/12/14/america-must-reckon-with-its-islamophobia/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/14/america-must-reckon-with-its-islamophobia/</guid>
+            <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How AI Is Changing Holiday Shopping—and What to Know]]></title>
+            <link>https://time.com/article/2026/12/14/ai-shopping-holidays-2026/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/14/ai-shopping-holidays-2026/</guid>
+            <dc:creator><![CDATA[Andrew R. Chow]]></dc:creator>
+            <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored]]></title>
             <link>https://time.com/article/2026/12/13/judge-blocks-trump-s-plans-for-d-c-golf-course-orders-operations-restored/</link>
@@ -27,7 +68,6 @@
             <title><![CDATA[The False Promise of Period Tracking Apps for Women Athletes]]></title>
             <link>https://time.com/article/2026/12/13/the-false-promise-of-period-tracking-apps-for-women-athletes/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/13/the-false-promise-of-period-tracking-apps-for-women-athletes/</guid>
-            <dc:creator><![CDATA[Meredith Reiches and Sarah S. Richardson]]></dc:creator>
             <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -52,6 +92,13 @@
             <title><![CDATA[TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai]]></title>
             <link>https://time.com/article/2026/12/12/time100-next-india-toasts/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/12/time100-next-india-toasts/</guid>
+            <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Problem With Toxic Resilience]]></title>
+            <link>https://time.com/article/2026/12/12/the-problem-with-toxic-resilience/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/12/the-problem-with-toxic-resilience/</guid>
+            <dc:creator><![CDATA[Aditi Nerurkar]]></dc:creator>
             <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -110,6 +157,20 @@
             <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Youth Mental Health Belongs in Climate Action]]></title>
+            <link>https://time.com/article/2026/12/11/youth-mental-health-belongs-in-climate-action/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/11/youth-mental-health-belongs-in-climate-action/</guid>
+            <dc:creator><![CDATA[Natalie Heller]]></dc:creator>
+            <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Vox and Spain’s Age of Anger]]></title>
+            <link>https://time.com/article/2026/12/11/vox-spain-pedro-sanchez-far-right-anger/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/11/vox-spain-pedro-sanchez-far-right-anger/</guid>
+            <dc:creator><![CDATA[Máriam Martínez-Bascuñán]]></dc:creator>
+            <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA['The Murder of JonBenét Ramsey': TV Review]]></title>
             <link>https://time.com/article/2026/12/10/murder-of-jonbenet-ramsey-review-netflix/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/10/murder-of-jonbenet-ramsey-review-netflix/</guid>
@@ -125,13 +186,14 @@
         </item>
         <item>
             <title><![CDATA[Dario Amodei Is TIME’s 2026 Person of the Year]]></title>
-            <description><![CDATA[The Anthropic CEO is steering a powerful technology poised to change the planet]]></description>
             <link>https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/</guid>
+            <dc:creator><![CDATA[Billy Perrigo]]></dc:creator>
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Why Dario Amodei Is TIME’s 2026 Person of the Year]]></title>
+            <description><![CDATA[TIME’s editor-in-chief explains why we chose Dario Amodei as the 2026 Person of the Year.]]></description>
             <link>https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/</guid>
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
@@ -154,6 +216,7 @@
             <title><![CDATA[Behind the Scenes of TIME’s 2026 Person of the Year Issue]]></title>
             <link>https://time.com/article/2026/12/10/person-of-the-year-2026-editors-letter/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/10/person-of-the-year-2026-editors-letter/</guid>
+            <dc:creator><![CDATA[Sam Jacobs]]></dc:creator>
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3264,66 +3327,6 @@
             <guid isPermaLink="true">https://time.com/article/2026/10/22/swipe-right-on-the-devil/</guid>
             <dc:creator><![CDATA[Samantha Bergeson]]></dc:creator>
             <pubDate>Thu, 22 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Meta's Muse AI Is Winning Over Older Adults. Privacy Experts Are Worried]]></title>
-            <link>https://time.com/article/2026/10/22/ai-meta-muse-agent-older-users/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/22/ai-meta-muse-agent-older-users/</guid>
-            <dc:creator><![CDATA[Andrew R. Chow]]></dc:creator>
-            <pubDate>Thu, 22 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Cornell 7 and the Problem with Writing as Punishment]]></title>
-            <link>https://time.com/article/2026/10/22/the-cornell-7-and-the-problem-with-writing-as-punishment/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/22/the-cornell-7-and-the-problem-with-writing-as-punishment/</guid>
-            <pubDate>Thu, 22 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Price of Faustian Bargains with Trump]]></title>
-            <link>https://time.com/article/2026/10/22/trump-elon-musk-ukraine-oligarchs-starlink/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/22/trump-elon-musk-ukraine-oligarchs-starlink/</guid>
-            <pubDate>Thu, 22 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Does Anybody Want Morgan and Sasha?]]></title>
-            <link>https://time.com/article/2026/10/22/nobody-wants-this-season-3-morgan-sasha/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/22/nobody-wants-this-season-3-morgan-sasha/</guid>
-            <dc:creator><![CDATA[Judy Berman]]></dc:creator>
-            <pubDate>Thu, 22 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[MAHA Leader Calley Means Steps Down from Trump Administration Health Advisory Role]]></title>
-            <link>https://time.com/article/2026/10/22/maha-leader-calley-means-steps-down-from-trump-administration-health-advisory-role/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/22/maha-leader-calley-means-steps-down-from-trump-administration-health-advisory-role/</guid>
-            <dc:creator><![CDATA[Chantelle Lee]]></dc:creator>
-            <pubDate>Thu, 22 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A Personalized Cancer Vaccine Lowers Melanoma Recurrence by 42%]]></title>
-            <link>https://time.com/article/2026/10/22/moderna-merck-immunotherapy-lowers-melanoma-recurrence/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/22/moderna-merck-immunotherapy-lowers-melanoma-recurrence/</guid>
-            <dc:creator><![CDATA[Alice Park]]></dc:creator>
-            <pubDate>Thu, 22 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How America's AI Trust Issues Could Impact the Midterms]]></title>
-            <link>https://time.com/article/2026/10/21/how-america-s-ai-trust-issues-could-impact-the-midterms/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/21/how-america-s-ai-trust-issues-could-impact-the-midterms/</guid>
-            <dc:creator><![CDATA[Will Johnson]]></dc:creator>
-            <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why Elon Musk Wants to Merge SpaceX and Tesla]]></title>
-            <link>https://time.com/article/2026/10/21/elon-musk-spacex-tesla-merger-tech-business/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/21/elon-musk-spacex-tesla-merger-tech-business/</guid>
-            <dc:creator><![CDATA[Miranda Jeyaretnam]]></dc:creator>
-            <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Russia Releases Imprisoned American Man as Trump Envoy Meets With Putin]]></title>
-            <link>https://time.com/article/2026/10/21/russia-releases-imprisoned-american-stephen-hubbard-trump-putin-witkoff-deal/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/21/russia-releases-imprisoned-american-stephen-hubbard-trump-putin-witkoff-deal/</guid>
-            <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
