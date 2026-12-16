@@ -4,10 +4,59 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 05:55:51 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 01:46:39 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 15 Dec 2026 05:55:51 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 01:46:39 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Exclusive: Warren to File Bill to Tax Data Centers For Energy Use]]></title>
+            <description><![CDATA[The bill is projected to generate more than $440 billion over a decade]]></description>
+            <link>https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/</guid>
+            <dc:creator><![CDATA[Nik Popli]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why the Entire Police Force of a Rural Oklahoma Town Has Resigned]]></title>
+            <link>https://time.com/article/2026/12/15/police-force-rural-oklahoma-resigns-bodycam-traffic-stop/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/15/police-force-rural-oklahoma-resigns-bodycam-traffic-stop/</guid>
+            <dc:creator><![CDATA[Tiago Ventura]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower]]></title>
+            <link>https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate/</guid>
+            <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What to Know About the Latest GLP-1 Pill for Type 2 Diabetes]]></title>
+            <link>https://time.com/article/2026/12/15/fda-approves-eli-lilly-glp-1-pill-foundayo-type-2-diabetes/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/15/fda-approves-eli-lilly-glp-1-pill-foundayo-type-2-diabetes/</guid>
+            <dc:creator><![CDATA[Alice Park]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why You Might Need More Sleep in Winter]]></title>
+            <link>https://time.com/article/2026/12/15/why-you-might-need-more-sleep-in-winter/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/15/why-you-might-need-more-sleep-in-winter/</guid>
+            <dc:creator><![CDATA[Markham Heid]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[You Need to Start a Tiny Tradition. Here’s How to Make It Stick]]></title>
+            <link>https://time.com/article/2026/12/15/start-a-tiny-tradition-and-make-it-stick/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/15/start-a-tiny-tradition-and-make-it-stick/</guid>
+            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA['Avengers: Doomsday' Didn't Have to Be This Bad]]></title>
+            <link>https://time.com/article/2026/12/15/avengers-doomsday-review/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/15/avengers-doomsday-review/</guid>
+            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion at G20]]></title>
             <description><![CDATA[President Trump’s decision to invite Russia's Putin to participate in the G20 summit but not Ukraine's Zelensky has stirred debate.]]></description>
@@ -46,7 +95,12 @@
             <title><![CDATA[How AI Is Changing Holiday Shopping—and What to Know]]></title>
             <link>https://time.com/article/2026/12/14/ai-shopping-holidays-2026/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/14/ai-shopping-holidays-2026/</guid>
-            <dc:creator><![CDATA[Andrew R. Chow]]></dc:creator>
+            <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[NASA Is a Powerful Wealth Generator]]></title>
+            <link>https://time.com/article/2026/12/14/nasa-economic-impact-report-2025/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/14/nasa-economic-impact-report-2025/</guid>
             <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -68,6 +122,7 @@
             <title><![CDATA[The False Promise of Period Tracking Apps for Women Athletes]]></title>
             <link>https://time.com/article/2026/12/13/the-false-promise-of-period-tracking-apps-for-women-athletes/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/13/the-false-promise-of-period-tracking-apps-for-women-athletes/</guid>
+            <dc:creator><![CDATA[Meredith Reiches]]></dc:creator>
             <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3273,60 +3328,6 @@
             <link>https://time.com/article/2026/10/23/what-fake-wedgewood-polls-scandal-reveals-about-election-polling/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/23/what-fake-wedgewood-polls-scandal-reveals-about-election-polling/</guid>
             <pubDate>Fri, 23 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Review: 'Fatherland']]></title>
-            <link>https://time.com/article/2026/10/23/fatherland-movie-review/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/23/fatherland-movie-review/</guid>
-            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
-            <pubDate>Fri, 23 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The AI-Discovered Bug That Could Have Become a Cybersecurity Disaster]]></title>
-            <link>https://time.com/article/2026/10/23/ai-cybersecurity-php-hack/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/23/ai-cybersecurity-php-hack/</guid>
-            <dc:creator><![CDATA[Harry Booth]]></dc:creator>
-            <pubDate>Fri, 23 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Clean Energy Has a Lot Riding on the AI Data Center Boom]]></title>
-            <link>https://time.com/article/2026/10/23/clean-energy-ai-boom-coreweave/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/23/clean-energy-ai-boom-coreweave/</guid>
-            <dc:creator><![CDATA[Justin Worland]]></dc:creator>
-            <pubDate>Fri, 23 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Exclusive: Ben-Gvir’s Plan to Push Netanyahu Further Right]]></title>
-            <link>https://time.com/article/2026/10/22/ben-gvir-interview/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/22/ben-gvir-interview/</guid>
-            <dc:creator><![CDATA[Eric Cortellessa]]></dc:creator>
-            <pubDate>Thu, 22 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[U.S. Reportedly Considering Major Strikes on Iran After Midterms]]></title>
-            <link>https://time.com/article/2026/10/22/us-israel-iran-war-strikes-midterms/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/22/us-israel-iran-war-strikes-midterms/</guid>
-            <pubDate>Thu, 22 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Health Care Costs Are Becoming Unsustainable]]></title>
-            <link>https://time.com/article/2026/10/22/us-health-care-costs-becoming-unsustainable/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/22/us-health-care-costs-becoming-unsustainable/</guid>
-            <dc:creator><![CDATA[Alana Semuels]]></dc:creator>
-            <pubDate>Thu, 22 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Meta Sued in Australia Over Alleged Harm to Children]]></title>
-            <link>https://time.com/article/2026/10/22/australia-class-action-meta-social-media-harm-children/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/22/australia-class-action-meta-social-media-harm-children/</guid>
-            <pubDate>Thu, 22 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The True Story Behind 'Swipe Right on the Devil']]></title>
-            <link>https://time.com/article/2026/10/22/swipe-right-on-the-devil/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/22/swipe-right-on-the-devil/</guid>
-            <dc:creator><![CDATA[Samantha Bergeson]]></dc:creator>
-            <pubDate>Thu, 22 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
