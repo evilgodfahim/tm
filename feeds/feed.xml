@@ -4,9 +4,9 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 01:46:39 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 13:00:18 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 16 Dec 2026 01:46:39 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 13:00:18 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Exclusive: Warren to File Bill to Tax Data Centers For Energy Use]]></title>
@@ -33,7 +33,6 @@
             <title><![CDATA[What to Know About the Latest GLP-1 Pill for Type 2 Diabetes]]></title>
             <link>https://time.com/article/2026/12/15/fda-approves-eli-lilly-glp-1-pill-foundayo-type-2-diabetes/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/15/fda-approves-eli-lilly-glp-1-pill-foundayo-type-2-diabetes/</guid>
-            <dc:creator><![CDATA[Alice Park]]></dc:creator>
             <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -54,7 +53,12 @@
             <title><![CDATA['Avengers: Doomsday' Didn't Have to Be This Bad]]></title>
             <link>https://time.com/article/2026/12/15/avengers-doomsday-review/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/15/avengers-doomsday-review/</guid>
-            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[People Have Gotten Too Comfortable Canceling on Their Friends]]></title>
+            <link>https://time.com/article/2026/12/15/people-have-gotten-too-comfortable-canceling-on-their-friends/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/15/people-have-gotten-too-comfortable-canceling-on-their-friends/</guid>
             <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3321,12 +3325,6 @@
             <link>https://time.com/article/2026/10/23/the-atlantic-and-pacific-oceans-are-not-trump-s-to-rename/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/23/the-atlantic-and-pacific-oceans-are-not-trump-s-to-rename/</guid>
             <dc:creator><![CDATA[Reuben Rose-Redwood, Derek Alderman and Frédéric Giraut]]></dc:creator>
-            <pubDate>Fri, 23 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How a Fake Pollster May Have Hurt Real Candidates]]></title>
-            <link>https://time.com/article/2026/10/23/what-fake-wedgewood-polls-scandal-reveals-about-election-polling/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/23/what-fake-wedgewood-polls-scandal-reveals-about-election-polling/</guid>
             <pubDate>Fri, 23 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
