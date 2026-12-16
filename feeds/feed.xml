@@ -4,13 +4,62 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 13:00:18 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 21:35:17 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 16 Dec 2026 13:00:18 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 21:35:17 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[From $7.25 to $25? Inside the Democrats’ Minimum Wage Debate]]></title>
+            <description><![CDATA[Democrats want to more than double the federal minimum wage. Could they craft a bill Trump wouldn't veto?]]></description>
+            <link>https://time.com/article/2026/12/16/democrats-raising-minimum-wage-priority-but-differ-on-how-high-to-go/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/16/democrats-raising-minimum-wage-priority-but-differ-on-how-high-to-go/</guid>
+            <dc:creator><![CDATA[Nik Popli]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The 3,000-Year-Old Law That Could Tame AI]]></title>
+            <link>https://time.com/article/2026/12/16/the-3-000-year-old-law-that-could-tame-ai/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/16/the-3-000-year-old-law-that-could-tame-ai/</guid>
+            <dc:creator><![CDATA[Gabriele Mazzini]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Year America Turned on Trump—and Upended Both Parties]]></title>
+            <link>https://time.com/article/2026/12/16/the-year-america-turned-on-trump-and-upended-both-parties/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/16/the-year-america-turned-on-trump-and-upended-both-parties/</guid>
+            <dc:creator><![CDATA[Philip Elliott]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[You Can Now Test Your Blood for Dozens of Cancers]]></title>
+            <link>https://time.com/article/2026/12/16/you-can-now-test-blood-for-dozens-of-cancers-galleri-grail/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/16/you-can-now-test-blood-for-dozens-of-cancers-galleri-grail/</guid>
+            <dc:creator><![CDATA[Alice Park]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Rescue a Friend Who’s Cornered at a Party]]></title>
+            <link>https://time.com/article/2026/12/16/how-to-rescue-someone-stuck-in-conversation/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/16/how-to-rescue-someone-stuck-in-conversation/</guid>
+            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The True Story Behind 'Give Me Some Sugah']]></title>
+            <link>https://time.com/article/2026/12/16/give-me-some-sugah-true-story/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/16/give-me-some-sugah-true-story/</guid>
+            <dc:creator><![CDATA[Barry Levitt]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The History of The Page 3 Girl]]></title>
+            <link>https://time.com/article/2026/12/16/ink-rupert-murdoch-page-three-girl/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/16/ink-rupert-murdoch-page-three-girl/</guid>
+            <dc:creator><![CDATA[Barry Levitt]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Exclusive: Warren to File Bill to Tax Data Centers For Energy Use]]></title>
-            <description><![CDATA[The bill is projected to generate more than $440 billion over a decade]]></description>
             <link>https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/</guid>
             <dc:creator><![CDATA[Nik Popli]]></dc:creator>
@@ -20,7 +69,6 @@
             <title><![CDATA[Why the Entire Police Force of a Rural Oklahoma Town Has Resigned]]></title>
             <link>https://time.com/article/2026/12/15/police-force-rural-oklahoma-resigns-bodycam-traffic-stop/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/15/police-force-rural-oklahoma-resigns-bodycam-traffic-stop/</guid>
-            <dc:creator><![CDATA[Tiago Ventura]]></dc:creator>
             <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3280,52 +3328,6 @@
             <guid isPermaLink="true">https://time.com/article/2026/10/24/the-fight-over-who-counts-in-india/</guid>
             <dc:creator><![CDATA[Asim Ali]]></dc:creator>
             <pubDate>Sat, 24 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump Thinks Alaskans Could Vote for the Wrong Sullivan. What Can the DOJ Do?]]></title>
-            <link>https://time.com/article/2026/10/24/trump-thinks-alaskans-could-vote-for-the-wrong-sullivan-what-can-the-doj-do-/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/24/trump-thinks-alaskans-could-vote-for-the-wrong-sullivan-what-can-the-doj-do-/</guid>
-            <pubDate>Sat, 24 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Our Brains Weren’t Built for This Much Comparison]]></title>
-            <link>https://time.com/article/2026/10/24/our-brains-weren-t-built-for-this-much-comparison/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/24/our-brains-weren-t-built-for-this-much-comparison/</guid>
-            <pubDate>Sat, 24 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Venezuelans Take to the Streets to Demand Democracy]]></title>
-            <link>https://time.com/article/2026/10/23/venezuela-protests-presidential-elections-opposition-maduro-machado-trump/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/23/venezuela-protests-presidential-elections-opposition-maduro-machado-trump/</guid>
-            <dc:creator><![CDATA[Chad de Guzman]]></dc:creator>
-            <pubDate>Fri, 23 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[China Cannot Remain the World’s Factory. What Comes Next?]]></title>
-            <link>https://time.com/article/2026/10/23/china-manufacturing-technology-export-economic-strategy/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/23/china-manufacturing-technology-export-economic-strategy/</guid>
-            <pubDate>Fri, 23 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Real Child Protection Cases That Inspired 'Fjord']]></title>
-            <link>https://time.com/article/2026/10/23/fjord-true-story/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/23/fjord-true-story/</guid>
-            <dc:creator><![CDATA[Tomris Laffly]]></dc:creator>
-            <pubDate>Fri, 23 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why Trump’s Rebrand of Artificial Intelligence to Super Intelligence Matters]]></title>
-            <link>https://time.com/article/2026/10/23/why-trump-s-rebrand-of-artificial-intelligence-to-super-intelligent-matters/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/23/why-trump-s-rebrand-of-artificial-intelligence-to-super-intelligent-matters/</guid>
-            <dc:creator><![CDATA[David Litt]]></dc:creator>
-            <pubDate>Fri, 23 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Atlantic and Pacific Oceans Are Not Trump’s to Rename]]></title>
-            <link>https://time.com/article/2026/10/23/the-atlantic-and-pacific-oceans-are-not-trump-s-to-rename/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/23/the-atlantic-and-pacific-oceans-are-not-trump-s-to-rename/</guid>
-            <dc:creator><![CDATA[Reuben Rose-Redwood, Derek Alderman and Frédéric Giraut]]></dc:creator>
-            <pubDate>Fri, 23 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
