@@ -4,13 +4,12 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 21:35:17 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 01:59:24 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 16 Dec 2026 21:35:17 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 01:59:24 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[From $7.25 to $25? Inside the Democrats’ Minimum Wage Debate]]></title>
-            <description><![CDATA[Democrats want to more than double the federal minimum wage. Could they craft a bill Trump wouldn't veto?]]></description>
             <link>https://time.com/article/2026/12/16/democrats-raising-minimum-wage-priority-but-differ-on-how-high-to-go/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/16/democrats-raising-minimum-wage-priority-but-differ-on-how-high-to-go/</guid>
             <dc:creator><![CDATA[Nik Popli]]></dc:creator>
@@ -20,7 +19,6 @@
             <title><![CDATA[The 3,000-Year-Old Law That Could Tame AI]]></title>
             <link>https://time.com/article/2026/12/16/the-3-000-year-old-law-that-could-tame-ai/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/16/the-3-000-year-old-law-that-could-tame-ai/</guid>
-            <dc:creator><![CDATA[Gabriele Mazzini]]></dc:creator>
             <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -56,6 +54,14 @@
             <link>https://time.com/article/2026/12/16/ink-rupert-murdoch-page-three-girl/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/16/ink-rupert-murdoch-page-three-girl/</guid>
             <dc:creator><![CDATA[Barry Levitt]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Most Americans Say the U.S. Is Ready for a Woman President. Who Might Run in 2028?]]></title>
+            <description><![CDATA[A Politico poll finds 52% expect the first woman President to be a Democrat. With several leading women ruling out a run, here’s who to watch.]]></description>
+            <link>https://time.com/article/2026/12/16/most-americans-say-the-u-s-is-ready-for-a-woman-president-who-might-run-in-2028-/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/16/most-americans-say-the-u-s-is-ready-for-a-woman-president-who-might-run-in-2028-/</guid>
+            <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
             <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -147,6 +153,7 @@
             <title><![CDATA[How AI Is Changing Holiday Shopping—and What to Know]]></title>
             <link>https://time.com/article/2026/12/14/ai-shopping-holidays-2026/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/14/ai-shopping-holidays-2026/</guid>
+            <dc:creator><![CDATA[Andrew R. Chow]]></dc:creator>
             <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3321,13 +3328,6 @@
             <guid isPermaLink="true">https://time.com/article/2026/10/25/what-does-trump-s-declining-latino-support-mean-for-florida-/</guid>
             <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
             <pubDate>Sun, 25 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Fight Over Who Counts in India]]></title>
-            <link>https://time.com/article/2026/10/24/the-fight-over-who-counts-in-india/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/24/the-fight-over-who-counts-in-india/</guid>
-            <dc:creator><![CDATA[Asim Ali]]></dc:creator>
-            <pubDate>Sat, 24 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
