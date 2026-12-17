@@ -4,9 +4,9 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 15:30:36 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 20:10:44 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 17 Dec 2026 15:30:36 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 20:10:44 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Netflix's 'Unaccustomed Earth': TV Review]]></title>
@@ -16,15 +16,15 @@
             <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Trump Vetoes Epstein Files Bill, Setting Stage for Congress Showdown]]></title>
-            <description><![CDATA[Senate Democratic Leader Chuck Schumer condemned the move as "one of the most pathetic presidential vetoes of all time."]]></description>
+            <title><![CDATA[New Epstein Files Bill Becomes Law After Congress Overrides Trump's Veto]]></title>
+            <description><![CDATA[Republican Representative Thomas Massie of Kentucky said the House vote signified that Trump's "iron grip on the GOP is over today."]]></description>
             <link>https://time.com/article/2026/12/17/trump-vetoes-epstein-files-bill-setting-stage-for-congress-override-vote/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/17/trump-vetoes-epstein-files-bill-setting-stage-for-congress-override-vote/</guid>
             <dc:creator><![CDATA[Olivia-Anne Cleary and Callum Sutherland]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Lutnick Defends Record on AI Chip Controls in Opening of Senate Hearing]]></title>
+            <title><![CDATA['You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal]]></title>
             <link>https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/</guid>
             <dc:creator><![CDATA[Nik Popli]]></dc:creator>
@@ -59,6 +59,31 @@
             <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Trump, Xi, and the Limits of Great Power Summits]]></title>
+            <link>https://time.com/article/2026/12/17/trump-xi-jinping-china-america-g20/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/17/trump-xi-jinping-china-america-g20/</guid>
+            <dc:creator><![CDATA[Zack Cooper]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Five Republicans Who Voted Against Overriding Trump’s Epstein Files Veto]]></title>
+            <link>https://time.com/article/2026/12/17/the-five-republicans-who-voted-against-overriding-trump-s-epstein-files-veto/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/17/the-five-republicans-who-voted-against-overriding-trump-s-epstein-files-veto/</guid>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[2026 Was a Big Year for Space]]></title>
+            <link>https://time.com/article/2026/12/17/top-space-news-of-the-year/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/17/top-space-news-of-the-year/</guid>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What 2026 Revealed About the Future of Climate Change]]></title>
+            <link>https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/</guid>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[From $7.25 to $25? Inside the Democrats’ Minimum Wage Debate]]></title>
             <link>https://time.com/article/2026/12/16/democrats-raising-minimum-wage-priority-but-differ-on-how-high-to-go/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/16/democrats-raising-minimum-wage-priority-but-differ-on-how-high-to-go/</guid>
@@ -82,6 +107,7 @@
             <title><![CDATA[You Can Now Test Your Blood for Dozens of Cancers]]></title>
             <link>https://time.com/article/2026/12/16/you-can-now-test-blood-for-dozens-of-cancers-galleri-grail/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/16/you-can-now-test-blood-for-dozens-of-cancers-galleri-grail/</guid>
+            <dc:creator><![CDATA[Alice Park]]></dc:creator>
             <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -163,6 +189,7 @@
             <title><![CDATA['Avengers: Doomsday' Didn't Have to Be This Bad]]></title>
             <link>https://time.com/article/2026/12/15/avengers-doomsday-review/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/15/avengers-doomsday-review/</guid>
+            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
             <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3306,32 +3333,6 @@
             <link>https://time.com/article/2026/10/26/brazil-lula-bolsonaro-presidential-election-trump/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/26/brazil-lula-bolsonaro-presidential-election-trump/</guid>
             <dc:creator><![CDATA[Miranda Jeyaretnam]]></dc:creator>
-            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Exiled Opposition Leader María Corina Machado Returns to Venezuela]]></title>
-            <link>https://time.com/article/2026/10/26/venezuela-maria-corina-machado-return-opposition-election-democracy/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/26/venezuela-maria-corina-machado-return-opposition-election-democracy/</guid>
-            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[AI Colonies Are Coming]]></title>
-            <link>https://time.com/article/2026/10/26/ai-colonies-are-coming/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/26/ai-colonies-are-coming/</guid>
-            <dc:creator><![CDATA[Noah Giansiracusa]]></dc:creator>
-            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A New Way to Think About Women’s Heart Health]]></title>
-            <link>https://time.com/article/2026/10/26/a-new-way-to-think-about-women-heart-health-sadiya-s-khan-essay/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/26/a-new-way-to-think-about-women-heart-health-sadiya-s-khan-essay/</guid>
-            <dc:creator><![CDATA[Sadiya S. Khan]]></dc:creator>
-            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[New Details of Rape Allegation Against Trump Revealed in Democrats’ Epstein Report]]></title>
-            <link>https://time.com/article/2026/10/26/house-democrats-unveil-new-details-from-trump-accuser/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/26/house-democrats-unveil-new-details-from-trump-accuser/</guid>
             <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
