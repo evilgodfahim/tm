@@ -4,9 +4,9 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 08:09:17 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 15:30:36 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 17 Dec 2026 08:09:17 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 15:30:36 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Netflix's 'Unaccustomed Earth': TV Review]]></title>
@@ -16,16 +16,59 @@
             <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Trump Vetoes Epstein Files Bill, Setting Stage for Congress Showdown]]></title>
+            <description><![CDATA[Senate Democratic Leader Chuck Schumer condemned the move as "one of the most pathetic presidential vetoes of all time."]]></description>
+            <link>https://time.com/article/2026/12/17/trump-vetoes-epstein-files-bill-setting-stage-for-congress-override-vote/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/17/trump-vetoes-epstein-files-bill-setting-stage-for-congress-override-vote/</guid>
+            <dc:creator><![CDATA[Olivia-Anne Cleary and Callum Sutherland]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Lutnick Defends Record on AI Chip Controls in Opening of Senate Hearing]]></title>
+            <link>https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/</guid>
+            <dc:creator><![CDATA[Nik Popli]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why Families Should Be Invited to Work Holiday Parties]]></title>
+            <link>https://time.com/article/2026/12/17/why-families-should-be-invited-to-work-holiday-parties/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/17/why-families-should-be-invited-to-work-holiday-parties/</guid>
+            <dc:creator><![CDATA[Kara Alaimo]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[America Could Win the AI Race and Still Lose the AI Economy]]></title>
+            <link>https://time.com/article/2026/12/17/america-could-win-the-ai-race-and-still-lose-the-ai-economy/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/17/america-could-win-the-ai-race-and-still-lose-the-ai-economy/</guid>
+            <dc:creator><![CDATA[Carlos Guestrin]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Pitt Will Put Its Doctors to the Test in Season 3]]></title>
+            <link>https://time.com/article/2026/12/17/the-pitt-season-3-interview/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/17/the-pitt-season-3-interview/</guid>
+            <dc:creator><![CDATA[Eliana Dockterman]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Breaking Down the Ending of 'Quiztopia']]></title>
+            <link>https://time.com/article/2026/12/17/quiztopia-netflix-ending-explained/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/17/quiztopia-netflix-ending-explained/</guid>
+            <dc:creator><![CDATA[Kayti Burt]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[From $7.25 to $25? Inside the Democrats’ Minimum Wage Debate]]></title>
             <link>https://time.com/article/2026/12/16/democrats-raising-minimum-wage-priority-but-differ-on-how-high-to-go/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/16/democrats-raising-minimum-wage-priority-but-differ-on-how-high-to-go/</guid>
-            <dc:creator><![CDATA[Nik Popli]]></dc:creator>
             <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[The 3,000-Year-Old Law That Could Tame AI]]></title>
             <link>https://time.com/article/2026/12/16/the-3-000-year-old-law-that-could-tame-ai/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/16/the-3-000-year-old-law-that-could-tame-ai/</guid>
+            <dc:creator><![CDATA[Gabriele Mazzini]]></dc:creator>
             <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -39,7 +82,6 @@
             <title><![CDATA[You Can Now Test Your Blood for Dozens of Cancers]]></title>
             <link>https://time.com/article/2026/12/16/you-can-now-test-blood-for-dozens-of-cancers-galleri-grail/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/16/you-can-now-test-blood-for-dozens-of-cancers-galleri-grail/</guid>
-            <dc:creator><![CDATA[Alice Park]]></dc:creator>
             <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -72,6 +114,12 @@
             <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Jacky Liang and the Value of Life in America]]></title>
+            <link>https://time.com/article/2026/12/16/jacky-liang-and-the-value-of-life-in-america/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/16/jacky-liang-and-the-value-of-life-in-america/</guid>
+            <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Exclusive: Warren to File Bill to Tax Data Centers For Energy Use]]></title>
             <link>https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/</guid>
@@ -94,6 +142,7 @@
             <title><![CDATA[What to Know About the Latest GLP-1 Pill for Type 2 Diabetes]]></title>
             <link>https://time.com/article/2026/12/15/fda-approves-eli-lilly-glp-1-pill-foundayo-type-2-diabetes/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/15/fda-approves-eli-lilly-glp-1-pill-foundayo-type-2-diabetes/</guid>
+            <dc:creator><![CDATA[Alice Park]]></dc:creator>
             <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -120,6 +169,7 @@
             <title><![CDATA[People Have Gotten Too Comfortable Canceling on Their Friends]]></title>
             <link>https://time.com/article/2026/12/15/people-have-gotten-too-comfortable-canceling-on-their-friends/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/15/people-have-gotten-too-comfortable-canceling-on-their-friends/</guid>
+            <dc:creator><![CDATA[Vanessa Scaringi]]></dc:creator>
             <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3283,51 +3333,6 @@
             <link>https://time.com/article/2026/10/26/house-democrats-unveil-new-details-from-trump-accuser/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/26/house-democrats-unveil-new-details-from-trump-accuser/</guid>
             <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Lula’s Victory in Brazil Is a Defeat for Trumpism]]></title>
-            <link>https://time.com/article/2026/10/26/lula-brazil-election-victory-bolsonaro-trump-defeat/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/26/lula-brazil-election-victory-bolsonaro-trump-defeat/</guid>
-            <dc:creator><![CDATA[Adriana Carranca]]></dc:creator>
-            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[World’s Top GreenTech Companies of 2027 Search]]></title>
-            <link>https://time.com/article/2026/10/26/worlds-top-greentech-companies-2027-search/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/26/worlds-top-greentech-companies-2027-search/</guid>
-            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Politeness Has Changed. Our Language Shows How]]></title>
-            <link>https://time.com/article/2026/10/26/politeness-has-changed-our-language-shows-how/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/26/politeness-has-changed-our-language-shows-how/</guid>
-            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ukraine’s Satellite Disruption Exposes a Central Risk of Modern Warfare]]></title>
-            <link>https://time.com/article/2026/10/26/ukraine-s-satellite-disruption-exposes-a-central-risk-of-modern-warfare/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/26/ukraine-s-satellite-disruption-exposes-a-central-risk-of-modern-warfare/</guid>
-            <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
-            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why Catholic Bishops Are Apologizing Over a Photo With Trump]]></title>
-            <link>https://time.com/article/2026/10/26/catholic-bishops-apologize-meeting-with-trump-white-house-video/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/26/catholic-bishops-apologize-meeting-with-trump-white-house-video/</guid>
-            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Daylight Saving Time Ends This Week. Here's How to Prepare]]></title>
-            <link>https://time.com/article/2026/10/26/daylight-saving-time-standard-clock-change-2026-sleep-health-bill/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/26/daylight-saving-time-standard-clock-change-2026-sleep-health-bill/</guid>
-            <dc:creator><![CDATA[Chantelle Lee]]></dc:creator>
-            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Former General Who Could End the Netanyahu Era]]></title>
-            <link>https://time.com/article/2026/10/25/gadi-eisenkot-exclusive-interview/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/25/gadi-eisenkot-exclusive-interview/</guid>
-            <pubDate>Sun, 25 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
