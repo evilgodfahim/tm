@@ -4,10 +4,17 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 00:03:38 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 06:03:01 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 00:03:38 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 06:03:01 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Everyone Who Dies in 'Avengers: Doomsday']]></title>
+            <link>https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/</guid>
+            <dc:creator><![CDATA[James Grebey]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Netflix's 'Unaccustomed Earth': TV Review]]></title>
             <link>https://time.com/article/2026/12/17/unaccustomed-earth-review-netflix/</link>
@@ -27,7 +34,6 @@
             <title><![CDATA['You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal]]></title>
             <link>https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/</guid>
-            <dc:creator><![CDATA[Nik Popli]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -81,6 +87,21 @@
             <title><![CDATA[What 2026 Revealed About the Future of Climate Change]]></title>
             <link>https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/</guid>
+            <dc:creator><![CDATA[Justin Worland]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive]]></title>
+            <description><![CDATA[Imran Khan’s sons fear for his health as the jailed former Prime Minister remains at the center of Pakistan’s political crisis.]]></description>
+            <link>https://time.com/article/2026/12/17/former-pakistan-prime-minister-imran-khan-health-fears/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/17/former-pakistan-prime-minister-imran-khan-health-fears/</guid>
+            <dc:creator><![CDATA[Charlie Campbell]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[‘Skipping Christmas’: Holiday Festivities Cut Back Across Asia Amid Rising Prices]]></title>
+            <link>https://time.com/article/2026/12/17/christmas-holiday-spending-cutbacks-asia-economy-affordability-inflation/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/17/christmas-holiday-spending-cutbacks-asia-economy-affordability-inflation/</guid>
             <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -143,6 +164,7 @@
             <title><![CDATA[Jacky Liang and the Value of Life in America]]></title>
             <link>https://time.com/article/2026/12/16/jacky-liang-and-the-value-of-life-in-america/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/16/jacky-liang-and-the-value-of-life-in-america/</guid>
+            <dc:creator><![CDATA[Viet Thanh Nguyễn]]></dc:creator>
             <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3314,26 +3336,6 @@
             <link>https://time.com/article/2026/10/27/midterm-elections-early-voting-data-democrats-republicans-hispanic-voters/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/27/midterm-elections-early-voting-data-democrats-republicans-hispanic-voters/</guid>
             <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Israel's Choice]]></title>
-            <link>https://time.com/article/2026/10/26/israel-election/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/26/israel-election/</guid>
-            <dc:creator><![CDATA[Eric Cortellessa]]></dc:creator>
-            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Maine's Senate Race Comes Down to Collins' Record]]></title>
-            <link>https://time.com/article/2026/10/26/in-maine-a-toss-up-senate-race-is-about-the-incumbent-and-not-much-else/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/26/in-maine-a-toss-up-senate-race-is-about-the-incumbent-and-not-much-else/</guid>
-            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Brazil Re-Elects Lula for Historic Fourth Term]]></title>
-            <link>https://time.com/article/2026/10/26/brazil-lula-bolsonaro-presidential-election-trump/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/26/brazil-lula-bolsonaro-presidential-election-trump/</guid>
-            <dc:creator><![CDATA[Miranda Jeyaretnam]]></dc:creator>
-            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
