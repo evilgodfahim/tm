@@ -4,15 +4,22 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 06:03:01 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 13:31:26 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 06:03:01 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 13:31:26 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Everyone Who Dies in 'Avengers: Doomsday']]></title>
             <link>https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/</guid>
             <dc:creator><![CDATA[James Grebey]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Next Congress Must Confront AI’s Hidden Health Costs]]></title>
+            <link>https://time.com/article/2026/12/18/the-next-congress-must-confront-ai-s-hidden-health-costs/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/18/the-next-congress-must-confront-ai-s-hidden-health-costs/</guid>
+            <dc:creator><![CDATA[Natasha DeJarnett]]></dc:creator>
             <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -54,7 +61,6 @@
             <title><![CDATA[The Pitt Will Put Its Doctors to the Test in Season 3]]></title>
             <link>https://time.com/article/2026/12/17/the-pitt-season-3-interview/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/17/the-pitt-season-3-interview/</guid>
-            <dc:creator><![CDATA[Eliana Dockterman]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -75,6 +81,7 @@
             <title><![CDATA[The Six Republicans Who Voted Against Overriding Trump’s Epstein Files Veto]]></title>
             <link>https://time.com/article/2026/12/17/the-five-republicans-who-voted-against-overriding-trump-s-epstein-files-veto/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/17/the-five-republicans-who-voted-against-overriding-trump-s-epstein-files-veto/</guid>
+            <dc:creator><![CDATA[Olivia-Anne Cleary]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -85,6 +92,7 @@
         </item>
         <item>
             <title><![CDATA[What 2026 Revealed About the Future of Climate Change]]></title>
+            <description><![CDATA[This year offered a glimpse of what will define climate efforts for decades to come]]></description>
             <link>https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/</guid>
             <dc:creator><![CDATA[Justin Worland]]></dc:creator>
@@ -92,7 +100,6 @@
         </item>
         <item>
             <title><![CDATA[Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive]]></title>
-            <description><![CDATA[Imran Khan’s sons fear for his health as the jailed former Prime Minister remains at the center of Pakistan’s political crisis.]]></description>
             <link>https://time.com/article/2026/12/17/former-pakistan-prime-minister-imran-khan-health-fears/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/17/former-pakistan-prime-minister-imran-khan-health-fears/</guid>
             <dc:creator><![CDATA[Charlie Campbell]]></dc:creator>
@@ -3329,12 +3336,6 @@
             <link>https://time.com/article/2026/10/27/standing-on-one-leg-balance/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/27/standing-on-one-leg-balance/</guid>
             <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
-            <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What Early Voting Data Is Showing About the Midterm Elections]]></title>
-            <link>https://time.com/article/2026/10/27/midterm-elections-early-voting-data-democrats-republicans-hispanic-voters/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/27/midterm-elections-early-voting-data-democrats-republicans-hispanic-voters/</guid>
             <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
