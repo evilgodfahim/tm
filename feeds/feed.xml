@@ -4,9 +4,9 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 18:31:28 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 22:33:23 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 18:31:28 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 22:33:23 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Everyone Who Dies in 'Avengers: Doomsday']]></title>
@@ -20,6 +20,55 @@
             <link>https://time.com/article/2026/12/18/the-next-congress-must-confront-ai-s-hidden-health-costs/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/18/the-next-congress-must-confront-ai-s-hidden-health-costs/</guid>
             <dc:creator><![CDATA[Natasha DeJarnett]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Grapple With the Coming Sci-Fi Future]]></title>
+            <link>https://time.com/article/2026/12/18/artificial-intelligence-risks-us-china-sci-fi-future/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/18/artificial-intelligence-risks-us-china-sci-fi-future/</guid>
+            <dc:creator><![CDATA[Jonathan Tepperman]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A New Weight-Loss Drug Targets More Than GLP-1]]></title>
+            <link>https://time.com/article/2026/12/18/new-weight-loss-drug-targets-more-than-glp-1/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/18/new-weight-loss-drug-targets-more-than-glp-1/</guid>
+            <dc:creator><![CDATA[Alice Park]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA['Avengers: Doomsday' Totally Wastes Doom]]></title>
+            <link>https://time.com/article/2026/12/18/avengers-doomsday-waste-doom/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/18/avengers-doomsday-waste-doom/</guid>
+            <dc:creator><![CDATA[James Grebey]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What 2026 Revealed About the Creator Economy]]></title>
+            <link>https://time.com/article/2026/12/18/2026-revealed-about-the-creator-economy/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/18/2026-revealed-about-the-creator-economy/</guid>
+            <dc:creator><![CDATA[Avery Stone]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Breaking Down the Ending of 'Dune: Part Three']]></title>
+            <link>https://time.com/article/2026/12/18/dune-part-three-ending-explained/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/18/dune-part-three-ending-explained/</guid>
+            <dc:creator><![CDATA[Megan McCluskey]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[In 'La Gradiva,' Teenagers on a Field Trip to Naples See the Ancient World, and Themselves, Anew]]></title>
+            <link>https://time.com/article/2026/12/18/la-gradiva-movie-review/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/18/la-gradiva-movie-review/</guid>
+            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Forces Shaping Climate Action in 2027]]></title>
+            <link>https://time.com/article/2026/12/18/climate-trends-to-watch-2027/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/18/climate-trends-to-watch-2027/</guid>
+            <dc:creator><![CDATA[Justin Worland]]></dc:creator>
             <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3287,54 +3336,6 @@
             <link>https://time.com/article/2026/10/27/nocturne-review-apple/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/27/nocturne-review-apple/</guid>
             <dc:creator><![CDATA[Judy Berman]]></dc:creator>
-            <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[ICE Does Not Belong at the Polls]]></title>
-            <link>https://time.com/article/2026/10/27/ice-does-not-belong-at-the-polls/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/27/ice-does-not-belong-at-the-polls/</guid>
-            <dc:creator><![CDATA[Wendy Weiser]]></dc:creator>
-            <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Justice Department Files More Charges Against James Comey]]></title>
-            <link>https://time.com/article/2026/10/27/james-comey-justice-department-charges-media-leaks/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/27/james-comey-justice-department-charges-media-leaks/</guid>
-            <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How the War in Iran Could Escalate]]></title>
-            <link>https://time.com/article/2026/10/27/how-the-war-in-iran-could-escalate/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/27/how-the-war-in-iran-could-escalate/</guid>
-            <dc:creator><![CDATA[Hamidreza Azizi]]></dc:creator>
-            <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Remote Work Was Supposed to Make Parenting Easier. Why Are Parents Still Struggling?]]></title>
-            <link>https://time.com/article/2026/10/27/remote-work-was-supposed-to-make-parenting-easier-why-are-parents-still-struggling-/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/27/remote-work-was-supposed-to-make-parenting-easier-why-are-parents-still-struggling-/</guid>
-            <dc:creator><![CDATA[Natalia Emanuel]]></dc:creator>
-            <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The New Relationship Minefield: Your Partner’s AI Chats]]></title>
-            <link>https://time.com/article/2026/10/27/new-relationship-minefield-partners-ai-chats/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/27/new-relationship-minefield-partners-ai-chats/</guid>
-            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
-            <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why Dangerous Fungi Are on the Rise]]></title>
-            <link>https://time.com/article/2026/10/27/why-dangerous-fungi-are-on-the-rise/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/27/why-dangerous-fungi-are-on-the-rise/</guid>
-            <dc:creator><![CDATA[Dominique Mosbergen]]></dc:creator>
-            <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[This 30-Second Habit Can Improve Your Balance]]></title>
-            <link>https://time.com/article/2026/10/27/standing-on-one-leg-balance/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/27/standing-on-one-leg-balance/</guid>
-            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
             <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
