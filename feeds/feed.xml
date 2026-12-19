@@ -4,13 +4,12 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 17:59:19 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 20:57:28 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 19 Dec 2026 17:59:19 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 20:57:28 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?]]></title>
-            <description><![CDATA[The 28-year-old still faces a separate murder trial in New York over the fatal shooting of UnitedHealthcare CEO Brian Thompson.]]></description>
             <link>https://time.com/article/2026/12/19/luigi-mangione-sentenced-to-more-than-35-years-in-prison-what-happens-next/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/19/luigi-mangione-sentenced-to-more-than-35-years-in-prison-what-happens-next/</guid>
             <dc:creator><![CDATA[T. Michelle Murphy]]></dc:creator>
@@ -20,6 +19,14 @@
             <title><![CDATA[Defending Europe: NATO, Russia, and the Rise of the Far Right]]></title>
             <link>https://time.com/article/2026/12/19/defending-europe-nato-russia-and-the-rise-of-the-far-right/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/19/defending-europe-nato-russia-and-the-rise-of-the-far-right/</guid>
+            <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America]]></title>
+            <description><![CDATA[The Pentagon chief’s partisan rhetoric marks a departure from his predecessors, a civil-military relations expert tells TIME.]]></description>
+            <link>https://time.com/article/2026/12/19/-bibles-babies-borders-and-bullets-hegseth-lays-out-his-vision-for-america-without-mentioning-iran/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/19/-bibles-babies-borders-and-bullets-hegseth-lays-out-his-vision-for-america-without-mentioning-iran/</guid>
+            <dc:creator><![CDATA[T. Michelle Murphy]]></dc:creator>
             <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -33,7 +40,6 @@
             <title><![CDATA[The Next Congress Must Confront AI’s Hidden Health Costs]]></title>
             <link>https://time.com/article/2026/12/18/the-next-congress-must-confront-ai-s-hidden-health-costs/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/18/the-next-congress-must-confront-ai-s-hidden-health-costs/</guid>
-            <dc:creator><![CDATA[Natasha DeJarnett]]></dc:creator>
             <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3327,14 +3333,6 @@
             <title><![CDATA[As Israelis Await Final Election Results, Netanyahu and Rival Face Tough Path to Power]]></title>
             <link>https://time.com/article/2026/10/27/israel-netanyahu-eisenkot-knesset-election-explainer/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/27/israel-netanyahu-eisenkot-knesset-election-explainer/</guid>
-            <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why Republicans Are Saying the Polls Are Wrong]]></title>
-            <description><![CDATA[Republicans argue that pollsters are undercounting their voters. That's happened in past elections in the Trump era.]]></description>
-            <link>https://time.com/article/2026/10/27/republicans-say-the-polls-are-wrong-could-that-be-true-/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/27/republicans-say-the-polls-are-wrong-could-that-be-true-/</guid>
-            <dc:creator><![CDATA[Philip Elliott]]></dc:creator>
             <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
