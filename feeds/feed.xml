@@ -4,10 +4,24 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 13:43:59 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 17:59:19 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 19 Dec 2026 13:43:59 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 17:59:19 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?]]></title>
+            <description><![CDATA[The 28-year-old still faces a separate murder trial in New York over the fatal shooting of UnitedHealthcare CEO Brian Thompson.]]></description>
+            <link>https://time.com/article/2026/12/19/luigi-mangione-sentenced-to-more-than-35-years-in-prison-what-happens-next/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/19/luigi-mangione-sentenced-to-more-than-35-years-in-prison-what-happens-next/</guid>
+            <dc:creator><![CDATA[T. Michelle Murphy]]></dc:creator>
+            <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Defending Europe: NATO, Russia, and the Rise of the Far Right]]></title>
+            <link>https://time.com/article/2026/12/19/defending-europe-nato-russia-and-the-rise-of-the-far-right/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/19/defending-europe-nato-russia-and-the-rise-of-the-far-right/</guid>
+            <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Everyone Who Dies in 'Avengers: Doomsday']]></title>
             <link>https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/</link>
@@ -107,9 +121,10 @@
             <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[The Pitt Will Put Its Doctors to the Test in Season 3]]></title>
+            <title><![CDATA['The Pitt' Will Put Its Doctors to the Test in Season 3]]></title>
             <link>https://time.com/article/2026/12/17/the-pitt-season-3-interview/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/17/the-pitt-season-3-interview/</guid>
+            <dc:creator><![CDATA[Eliana Dockterman]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -140,7 +155,6 @@
         </item>
         <item>
             <title><![CDATA[What 2026 Revealed About the Future of Climate Change]]></title>
-            <description><![CDATA[This year offered a glimpse of what will define climate efforts for decades to come]]></description>
             <link>https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/</guid>
             <dc:creator><![CDATA[Justin Worland]]></dc:creator>
@@ -150,7 +164,6 @@
             <title><![CDATA[Why Imran Khan’s Sons Fear He Won’t Leave Prison Alive]]></title>
             <link>https://time.com/article/2026/12/17/former-pakistan-prime-minister-imran-khan-health-fears/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/17/former-pakistan-prime-minister-imran-khan-health-fears/</guid>
-            <dc:creator><![CDATA[Charlie Campbell]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3322,20 +3335,6 @@
             <link>https://time.com/article/2026/10/27/republicans-say-the-polls-are-wrong-could-that-be-true-/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/27/republicans-say-the-polls-are-wrong-could-that-be-true-/</guid>
             <dc:creator><![CDATA[Philip Elliott]]></dc:creator>
-            <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Flávio Bolsonaro Flees to Miami After Brazil Election Loss]]></title>
-            <link>https://time.com/article/2026/10/27/brazil-flavio-bolsonaro-money-laundering-supreme-court-lula/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/27/brazil-flavio-bolsonaro-money-laundering-supreme-court-lula/</guid>
-            <dc:creator><![CDATA[Miranda Jeyaretnam and Connor Greene]]></dc:creator>
-            <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA['Nocturne': TV Review]]></title>
-            <link>https://time.com/article/2026/10/27/nocturne-review-apple/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/27/nocturne-review-apple/</guid>
-            <dc:creator><![CDATA[Judy Berman]]></dc:creator>
             <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
