@@ -4,10 +4,63 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 08:07:58 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 18:26:17 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 21 Dec 2026 08:07:58 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 18:26:17 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[A Milestone Year for Cancer and More]]></title>
+            <description><![CDATA[2026 was marked by advances in hard-to-treat cancers, GLP-1 drugs, and other areas of medicine.]]></description>
+            <link>https://time.com/article/2026/12/21/a-milestone-year-for-cancer-and-more/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/21/a-milestone-year-for-cancer-and-more/</guid>
+            <dc:creator><![CDATA[Alice Park]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What Are Americans Looking for in Their Next President?]]></title>
+            <link>https://time.com/article/2026/12/21/2028-presidential-race-americans-looking-for-candidate-polls/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/21/2028-presidential-race-americans-looking-for-candidate-polls/</guid>
+            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Paradox at the Heart of AI’s Future]]></title>
+            <link>https://time.com/article/2026/12/21/ai-industry-backlash-future/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/21/ai-industry-backlash-future/</guid>
+            <dc:creator><![CDATA[Andrew R. Chow]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Your Employer May Know About Your Expensive Health Problems]]></title>
+            <link>https://time.com/article/2026/12/21/your-employer-might-know-too-much-about-your-health/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/21/your-employer-might-know-too-much-about-your-health/</guid>
+            <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Abiy Ahmed’s Dangerous Gamble in Ethiopia]]></title>
+            <link>https://time.com/article/2026/12/21/abiy-ahmed-ethiopia-constitution-tigray-war-gamble/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/21/abiy-ahmed-ethiopia-constitution-tigray-war-gamble/</guid>
+            <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Get Ready for a Rare Christmas Eve Supermoon]]></title>
+            <link>https://time.com/article/2026/12/21/what-to-know-christmas-eve-supermoon/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/21/what-to-know-christmas-eve-supermoon/</guid>
+            <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why My Daughter Has a Flip Phone]]></title>
+            <link>https://time.com/article/2026/12/21/i-teach-middle-school-here-s-why-my-daughter-has-a-flip-phone/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/21/i-teach-middle-school-here-s-why-my-daughter-has-a-flip-phone/</guid>
+            <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Myth of the AI Miracle]]></title>
+            <link>https://time.com/article/2026/12/21/the-myth-of-the-ai-miracle/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/21/the-myth-of-the-ai-miracle/</guid>
+            <dc:creator><![CDATA[Nathaniel Lubin]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[We’re Starting Heart Disease Prevention Too Late]]></title>
             <link>https://time.com/article/2026/12/20/we-are-starting-heart-disease-prevention-too-late/</link>
@@ -54,10 +107,11 @@
             <title><![CDATA[The Next Congress Must Confront AI’s Hidden Health Costs]]></title>
             <link>https://time.com/article/2026/12/18/the-next-congress-must-confront-ai-s-hidden-health-costs/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/18/the-next-congress-must-confront-ai-s-hidden-health-costs/</guid>
+            <dc:creator><![CDATA[Natasha DeJarnett]]></dc:creator>
             <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[How to Grapple With the Coming Sci-Fi Future]]></title>
+            <title><![CDATA[The Trouble With Getting the Sci-Fi Future We Wanted]]></title>
             <link>https://time.com/article/2026/12/18/artificial-intelligence-risks-us-china-sci-fi-future/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/18/artificial-intelligence-risks-us-china-sci-fi-future/</guid>
             <dc:creator><![CDATA[Jonathan Tepperman]]></dc:creator>
@@ -177,6 +231,7 @@
             <title><![CDATA[What 2026 Revealed About the Future of Climate Change]]></title>
             <link>https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/</guid>
+            <dc:creator><![CDATA[Justin Worland]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3281,59 +3336,6 @@
             <guid isPermaLink="true">https://time.com/article/2026/10/28/what-to-say-intrusive-thoughts/</guid>
             <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
             <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What I Learned While Co-Writing 'Being Heumann']]></title>
-            <link>https://time.com/article/2026/10/28/being-heumann-movie-essay/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/28/being-heumann-movie-essay/</guid>
-            <dc:creator><![CDATA[Rebekah Taussig]]></dc:creator>
-            <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Activist Dolores Huerta Dies at 96. Here's What To Know About Her Trailblazing Life]]></title>
-            <link>https://time.com/article/2026/10/28/dolores-huerta-dies/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/28/dolores-huerta-dies/</guid>
-            <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[NASA's Artemis III Mission Will Be One of its Most Complex Flights Ever]]></title>
-            <link>https://time.com/article/2026/10/28/nasa-artemis-III-complex-mission/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/28/nasa-artemis-III-complex-mission/</guid>
-            <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[America's Favorite Brands, By Generation]]></title>
-            <description><![CDATA[See how different generations view popular brands in a survey by TIME and Statista.]]></description>
-            <link>https://time.com/article/2026/10/28/americas-best-brands-by-generation/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/28/americas-best-brands-by-generation/</guid>
-            <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Peptide Rush Has Begun]]></title>
-            <link>https://time.com/article/2026/10/28/peptide-rush-has-begun/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/28/peptide-rush-has-begun/</guid>
-            <dc:creator><![CDATA[Alana Semuels]]></dc:creator>
-            <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[I Thought Running Would Make Me Worthy of Love]]></title>
-            <link>https://time.com/article/2026/10/28/i-thought-running-would-make-me-worthy-of-love/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/28/i-thought-running-would-make-me-worthy-of-love/</guid>
-            <dc:creator><![CDATA[Nickademus de la Rosa]]></dc:creator>
-            <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Electrostates Could Redraw The Global Economy]]></title>
-            <link>https://time.com/article/2026/10/27/electrostates-global-economy/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/27/electrostates-global-economy/</guid>
-            <dc:creator><![CDATA[Jan Rosenow and Maria Mendiluce]]></dc:creator>
-            <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA['The One About Matthew Perry': TV Review]]></title>
-            <link>https://time.com/article/2026/10/27/the-one-about-matthew-perry-review/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/27/the-one-about-matthew-perry-review/</guid>
-            <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
