@@ -4,10 +4,31 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 08:14:16 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 16:21:02 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 22 Dec 2026 08:14:16 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 16:21:02 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The Return of Measles Is Changing What It Means to Be a Parent in America]]></title>
+            <description><![CDATA[The federal government should make regaining measles elimination status an explicit national public health priority, writes Syra Madad]]></description>
+            <link>https://time.com/article/2026/12/22/the-return-of-measles-is-changing-what-it-means-to-be-a-parent-in-america/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/22/the-return-of-measles-is-changing-what-it-means-to-be-a-parent-in-america/</guid>
+            <dc:creator><![CDATA[Syra Madad]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Jackie Kennedy, the CIA, and the Geopolitics of Fashion]]></title>
+            <link>https://time.com/article/2026/12/22/jackie-kennedy-cia-cold-war-politics-fashion/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/22/jackie-kennedy-cia-cold-war-politics-fashion/</guid>
+            <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The 10 Best K-Dramas of 2026]]></title>
+            <link>https://time.com/article/2026/12/22/the-10-best-korean-dramas-of-2026/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/22/the-10-best-korean-dramas-of-2026/</guid>
+            <dc:creator><![CDATA[Kayti Burt]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[A Milestone Year for Cancer and More]]></title>
             <link>https://time.com/article/2026/12/21/a-milestone-year-for-cancer-and-more/</link>
@@ -61,7 +82,6 @@
         </item>
         <item>
             <title><![CDATA[What to Expect From Trump’s First Meeting With Israel’s New Prime Minister]]></title>
-            <description><![CDATA[From Iran to Gaza, Trump has a new negotiating partner as he looks to deliver on his campaign pledge of lasting peace in the Middle East.]]></description>
             <link>https://time.com/article/2026/12/21/what-to-expect-from-trump-s-first-meeting-with-israel-s-new-prime-minister/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/21/what-to-expect-from-trump-s-first-meeting-with-israel-s-new-prime-minister/</guid>
             <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
@@ -601,7 +621,7 @@
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Why Iran Has Ordered Two Shutdowns in a Week]]></title>
+            <title><![CDATA[Why Iran Has Ordered Three Shutdowns in a Month]]></title>
             <link>https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak/</guid>
             <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
@@ -3315,26 +3335,6 @@
             <title><![CDATA[Alaska Governor Orders Probe Into Peltola Campaign Over Alleged Spoiler Scheme]]></title>
             <link>https://time.com/article/2026/10/29/trump-wants-democratic-alaska-senate-nominee-peltola-prosecuted-over-candidate-controversy/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/29/trump-wants-democratic-alaska-senate-nominee-peltola-prosecuted-over-candidate-controversy/</guid>
-            <pubDate>Thu, 29 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Europe Is Defying Trump by Rallying Around the ICC]]></title>
-            <link>https://time.com/article/2026/10/29/how-europe-is-defying-trump-by-rallying-around-the-icc/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/29/how-europe-is-defying-trump-by-rallying-around-the-icc/</guid>
-            <pubDate>Thu, 29 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Tributes Pour In for Patrick Stewart, Who Has Died at 86]]></title>
-            <link>https://time.com/article/2026/10/29/patrick-stewart-death-tributes/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/29/patrick-stewart-death-tributes/</guid>
-            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
-            <pubDate>Thu, 29 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Taxing Wealth Makes Sense, But It Won’t Fix Our Economy]]></title>
-            <link>https://time.com/article/2026/10/29/taxing-wealth-makes-sense-but-it-won-t-fix-our-economy/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/29/taxing-wealth-makes-sense-but-it-won-t-fix-our-economy/</guid>
-            <dc:creator><![CDATA[Mariana Mazzucato]]></dc:creator>
             <pubDate>Thu, 29 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
