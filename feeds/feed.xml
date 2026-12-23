@@ -4,10 +4,25 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 01:53:26 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 08:04:04 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 01:53:26 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 08:04:04 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Clint Eastwood Refused to Fade Away]]></title>
+            <description><![CDATA[The actor and director, who died at age 96, was more than a symbol of stolid masculinity. He changed with the times.]]></description>
+            <link>https://time.com/article/2026/12/23/clint-eastwood-obituary/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/23/clint-eastwood-obituary/</guid>
+            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
+            <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What Sara Duterte’s Impeachment Conviction Means for the Future of Philippine Politics]]></title>
+            <link>https://time.com/article/2026/12/23/philippines-politics-marcos-family-sara-duterte-impeachment-conviction-presidential-election/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/23/philippines-politics-marcos-family-sara-duterte-impeachment-conviction-presidential-election/</guid>
+            <dc:creator><![CDATA[Chad de Guzman]]></dc:creator>
+            <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[The Return of Measles Is Changing What It Means to Be a Parent in America]]></title>
             <description><![CDATA[The federal government should make regaining measles elimination status an explicit national public health priority, writes Syra Madad]]></description>
@@ -26,7 +41,6 @@
             <title><![CDATA[The 10 Best K-Dramas of 2026]]></title>
             <link>https://time.com/article/2026/12/22/the-10-best-korean-dramas-of-2026/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/22/the-10-best-korean-dramas-of-2026/</guid>
-            <dc:creator><![CDATA[Kayti Burt]]></dc:creator>
             <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -45,12 +59,10 @@
             <title><![CDATA[You Might Be Iron Deficient and Not Know It]]></title>
             <link>https://time.com/article/2026/12/22/iron-deficiency-anemia-how-to-tell/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/22/iron-deficiency-anemia-how-to-tell/</guid>
-            <dc:creator><![CDATA[Holly Burns]]></dc:creator>
             <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Why Trump Wants to Acquire the Red Cross Headquarters—and What Stands in His Way]]></title>
-            <description><![CDATA[Trump says his library foundation agreed to buy the complex to expand the White House. Senate Democrats are investigating the $25 million deal.]]></description>
             <link>https://time.com/article/2026/12/22/why-trump-wants-to-acquire-the-red-cross-headquarters-and-what-stands-in-his-way/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/22/why-trump-wants-to-acquire-the-red-cross-headquarters-and-what-stands-in-his-way/</guid>
             <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
@@ -3327,18 +3339,6 @@
             <guid isPermaLink="true">https://time.com/article/2026/10/30/ai-kids-common-sense-media/</guid>
             <dc:creator><![CDATA[Belinda Luscombe]]></dc:creator>
             <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Candidates Who Made History in the Midterms]]></title>
-            <link>https://time.com/article/2026/10/30/midterms-senate-governor-elections-race-gender-religion-history-nationwide-firsts/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/30/midterms-senate-governor-elections-race-gender-religion-history-nationwide-firsts/</guid>
-            <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump's Approval Is Historically Low This Close to the Midterms]]></title>
-            <link>https://time.com/article/2026/10/29/trump-approval-rating-midterm-elections-republicans/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/29/trump-approval-rating-midterm-elections-republicans/</guid>
-            <pubDate>Thu, 29 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
