@@ -4,13 +4,33 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 09:40:22 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 16:56:15 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 24 Dec 2026 09:40:22 GMT</pubDate>
+        <pubDate>Thu, 24 Dec 2026 16:56:15 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[The United Nations Appoints Its First Female Leader In History, Temporarily]]></title>
+            <description><![CDATA[Catherine Pollard will take up the role on Jan. 1 as the U.N. continues in its failure to agree on a new chief.]]></description>
+            <link>https://time.com/article/2026/12/24/united-nations-appoints-first-female-leader-only-temporarily/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/24/united-nations-appoints-first-female-leader-only-temporarily/</guid>
+            <dc:creator><![CDATA[Callum Sutherland]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What Your Gifts Say About You]]></title>
+            <link>https://time.com/article/2026/12/24/what-your-gifts-say-about-you/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/24/what-your-gifts-say-about-you/</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How 'Emily in Paris' Ends]]></title>
+            <link>https://time.com/article/2026/12/24/emily-in-paris-finale-ending/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/24/emily-in-paris-finale-ending/</guid>
+            <dc:creator><![CDATA[Isadora Wandermurem]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Clint Eastwood Refused to Fade Away]]></title>
-            <description><![CDATA[The actor and director, who died at age 96, was more than a symbol of stolid masculinity. He changed with the times.]]></description>
             <link>https://time.com/article/2026/12/23/clint-eastwood-obituary/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/23/clint-eastwood-obituary/</guid>
             <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
@@ -27,13 +47,13 @@
             <title><![CDATA[‘It’s Tough Losing Your Heroes’: Hollywood and Beyond Pay Tribute to Clint Eastwood]]></title>
             <link>https://time.com/article/2026/12/23/clint-eastwood-death-hollywood-politics-tributes/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/23/clint-eastwood-death-hollywood-politics-tributes/</guid>
+            <dc:creator><![CDATA[Miranda Jeyaretnam]]></dc:creator>
             <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[10 Questions to Ask Your Siblings Now That You’re Adults]]></title>
             <link>https://time.com/article/2026/12/23/questions-to-ask-adult-siblings/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/23/questions-to-ask-adult-siblings/</guid>
-            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
             <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -51,10 +71,9 @@
             <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Russia Launches Deadly Strikes on Ukraine Ahead of Christmas Ceasefires]]></title>
+            <title><![CDATA[First Russia-Ukraine Christmas Ceasefire Comes Into Force]]></title>
             <link>https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/</guid>
-            <dc:creator><![CDATA[Callum Sutherland]]></dc:creator>
             <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -88,6 +107,7 @@
             <title><![CDATA[What to Know About the MERS Cases Reported in China]]></title>
             <link>https://time.com/article/2026/12/22/mers-cases-reported-in-china/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/22/mers-cases-reported-in-china/</guid>
+            <dc:creator><![CDATA[Alice Park]]></dc:creator>
             <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -140,6 +160,7 @@
             <title><![CDATA[Get Ready for a Rare Christmas Eve Supermoon]]></title>
             <link>https://time.com/article/2026/12/21/what-to-know-christmas-eve-supermoon/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/21/what-to-know-christmas-eve-supermoon/</guid>
+            <dc:creator><![CDATA[Jeffrey Kluger]]></dc:creator>
             <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3318,27 +3339,6 @@
             <link>https://time.com/article/2026/10/30/the-true-story-behind-the-mosquito-bowl/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/30/the-true-story-behind-the-mosquito-bowl/</guid>
             <dc:creator><![CDATA[JP Mangalindan]]></dc:creator>
-            <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A Groundswell of Water Solutions in the Himalayas]]></title>
-            <link>https://time.com/article/2026/10/30/himalayas-climate-water-solutions/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/30/himalayas-climate-water-solutions/</guid>
-            <dc:creator><![CDATA[Anna Fiorentino]]></dc:creator>
-            <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Key Climate Issues to Watch In The Midterm Elections]]></title>
-            <link>https://time.com/article/2026/10/30/top-climate-issues-midterm-elections/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/30/top-climate-issues-midterm-elections/</guid>
-            <dc:creator><![CDATA[Simmone Shah]]></dc:creator>
-            <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[House Democrats Demand Trump Preserve Grok AI Chats After TIME Report]]></title>
-            <link>https://time.com/article/2026/10/30/house-democrats-trump-grok-ai-chats-musk/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/30/house-democrats-trump-grok-ai-chats-musk/</guid>
-            <dc:creator><![CDATA[Eric Cortellessa and Nik Popli]]></dc:creator>
             <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
