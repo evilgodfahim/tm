@@ -4,10 +4,46 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 08:44:46 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 16:09:46 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 25 Dec 2026 08:44:46 GMT</pubDate>
+        <pubDate>Fri, 25 Dec 2026 16:09:46 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[In Memoriam: Notable People Who Died in 2026]]></title>
+            <description><![CDATA[From Hollywood heavyweights to trailblazing activists, here's a look back at some of the prominent figures who died over the past 12 months.]]></description>
+            <link>https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/</guid>
+            <dc:creator><![CDATA[Olivia-Anne Cleary, Callum Sutherland and Tiago Ventura]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Review: 'Tender Loving Care']]></title>
+            <link>https://time.com/article/2026/12/25/tender-loving-care-review/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/25/tender-loving-care-review/</guid>
+            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The True Story Behind 'Mr. Irrelevant']]></title>
+            <link>https://time.com/article/2026/12/25/mr-irrelevant-john-tuggle-true-story/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/25/mr-irrelevant-john-tuggle-true-story/</guid>
+            <dc:creator><![CDATA[JP Mangalindan]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Robert Eggers on Werwulf's 'Merciless' Ending]]></title>
+            <link>https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/</guid>
+            <dc:creator><![CDATA[Megan McCluskey]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA['Harry Potter' Series Director Answers Our Questions]]></title>
+            <link>https://time.com/article/2026/12/25/mark-mylod-harry-potter-tv-show-interview-jk-rowling/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/25/mark-mylod-harry-potter-tv-show-interview-jk-rowling/</guid>
+            <dc:creator><![CDATA[Eliana Dockterman]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[The United Nations Appoints Its First Female Leader In History, Temporarily]]></title>
             <link>https://time.com/article/2026/12/24/united-nations-appoints-first-female-leader-only-temporarily/</link>
@@ -3305,41 +3341,6 @@
             <guid isPermaLink="true">https://time.com/article/2026/10/31/why-we-like-to-be-scared/</guid>
             <dc:creator><![CDATA[Coltan Scrivner]]></dc:creator>
             <pubDate>Sat, 31 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Review: 'The Only Living Pickpocket in New York']]></title>
-            <link>https://time.com/article/2026/10/30/only-living-pickpocket-in-new-york-review/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/30/only-living-pickpocket-in-new-york-review/</guid>
-            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
-            <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Key Congressional Races to Watch on Election Night]]></title>
-            <link>https://time.com/article/2026/10/30/the-key-congressional-races-to-watch-on-election-night/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/30/the-key-congressional-races-to-watch-on-election-night/</guid>
-            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
-            <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cybersecurity Is Economic Security]]></title>
-            <link>https://time.com/article/2026/10/30/cybersecurity-is-economic-security/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/30/cybersecurity-is-economic-security/</guid>
-            <dc:creator><![CDATA[Michael Miebach]]></dc:creator>
-            <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Is Running a Marathon Good for Your Heart?]]></title>
-            <link>https://time.com/article/2026/10/30/is-running-a-marathon-good-for-your-heart/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/30/is-running-a-marathon-good-for-your-heart/</guid>
-            <dc:creator><![CDATA[Veronique Greenwood]]></dc:creator>
-            <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[John Turturro on 'The Only Living Pickpocket in New York']]></title>
-            <link>https://time.com/article/2026/10/30/john-turturro-interview-only-living-pickpocket-in-new-york/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/30/john-turturro-interview-only-living-pickpocket-in-new-york/</guid>
-            <dc:creator><![CDATA[Eliza Berman]]></dc:creator>
-            <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
