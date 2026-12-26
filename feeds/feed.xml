@@ -4,13 +4,26 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 14:46:20 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 19:13:57 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 26 Dec 2026 14:46:20 GMT</pubDate>
+        <pubDate>Sat, 26 Dec 2026 19:13:57 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[Cuba Warns Against U.S. Invasion as Trump Weighs Military Action]]></title>
+            <description><![CDATA[Cuba’s Ambassador to the U.N. says the country is prepared to defend itself but is pushing for a diplomatic solution.]]></description>
+            <link>https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/</guid>
+            <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
+            <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[This New Year, Think a Decade Ahead]]></title>
+            <link>https://time.com/article/2026/12/26/this-new-year-think-a-decade-ahead/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/26/this-new-year-think-a-decade-ahead/</guid>
+            <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[In Memoriam: Notable People Who Died in 2026]]></title>
-            <description><![CDATA[From Hollywood heavyweights to trailblazing activists, here's a look back at some of the prominent figures who died over the past 12 months.]]></description>
             <link>https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/</guid>
             <dc:creator><![CDATA[Olivia-Anne Cleary, Callum Sutherland and Tiago Ventura]]></dc:creator>
@@ -41,7 +54,6 @@
             <title><![CDATA['Harry Potter' Series Director Answers Our Questions]]></title>
             <link>https://time.com/article/2026/12/25/mark-mylod-harry-potter-tv-show-interview-jk-rowling/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/25/mark-mylod-harry-potter-tv-show-interview-jk-rowling/</guid>
-            <dc:creator><![CDATA[Eliana Dockterman]]></dc:creator>
             <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3326,20 +3338,6 @@
             <link>https://time.com/article/2026/10/31/compost-halloween-pumpkins/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/31/compost-halloween-pumpkins/</guid>
             <dc:creator><![CDATA[Simmone Shah]]></dc:creator>
-            <pubDate>Sat, 31 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[D.C. and Virginia Join the Fight to Block Trump’s Triumphal Arch. What Happens Next?]]></title>
-            <link>https://time.com/article/2026/10/31/d-c-and-virginia-join-the-fight-to-block-trump-s-triumphal-arch-what-happens-next-/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/31/d-c-and-virginia-join-the-fight-to-block-trump-s-triumphal-arch-what-happens-next-/</guid>
-            <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
-            <pubDate>Sat, 31 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why We Like to Be Scared]]></title>
-            <link>https://time.com/article/2026/10/31/why-we-like-to-be-scared/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/31/why-we-like-to-be-scared/</guid>
-            <dc:creator><![CDATA[Coltan Scrivner]]></dc:creator>
             <pubDate>Sat, 31 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
