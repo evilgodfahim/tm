@@ -4,20 +4,26 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 17:12:13 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 21:43:10 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 27 Dec 2026 17:12:13 GMT</pubDate>
+        <pubDate>Sun, 27 Dec 2026 21:43:10 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[The 45 Most Anticipated TV Shows of 2027]]></title>
             <link>https://time.com/article/2026/12/27/the-most-anticipated-tv-shows-of-2027/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/27/the-most-anticipated-tv-shows-of-2027/</guid>
-            <dc:creator><![CDATA[Barry Levitt]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?]]></title>
+            <description><![CDATA[Here's what the latest economic figures reveal about Americans' financial well-being heading into 2027.]]></description>
+            <link>https://time.com/article/2026/12/27/trump-says-americans-are-more-prosperous-than-ever-what-do-the-numbers-show-/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/27/trump-says-americans-are-more-prosperous-than-ever-what-do-the-numbers-show-/</guid>
+            <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
             <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Cuba Warns Against U.S. Invasion as Trump Weighs Military Action]]></title>
-            <description><![CDATA[Cuba’s Ambassador to the U.N. says the country is prepared to defend itself but is pushing for a diplomatic solution.]]></description>
             <link>https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/</guid>
             <dc:creator><![CDATA[Rebecca Schneid]]></dc:creator>
@@ -33,7 +39,6 @@
             <title><![CDATA[In Memoriam: Notable People Who Died in 2026]]></title>
             <link>https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/</guid>
-            <dc:creator><![CDATA[Olivia-Anne Cleary, Callum Sutherland and Tiago Ventura]]></dc:creator>
             <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -61,6 +66,7 @@
             <title><![CDATA['Harry Potter' Series Director Answers Our Questions]]></title>
             <link>https://time.com/article/2026/12/25/mark-mylod-harry-potter-tv-show-interview-jk-rowling/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/25/mark-mylod-harry-potter-tv-show-interview-jk-rowling/</guid>
+            <dc:creator><![CDATA[Eliana Dockterman]]></dc:creator>
             <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3332,12 +3338,6 @@
             <link>https://time.com/article/2026/10/31/the-mosquito-bowl-review/</link>
             <guid isPermaLink="true">https://time.com/article/2026/10/31/the-mosquito-bowl-review/</guid>
             <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
-            <pubDate>Sat, 31 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Americans Lost Nearly $18B Last Year to Cyberscams. What Can Congress Do?]]></title>
-            <link>https://time.com/article/2026/10/31/americans-lost-nearly-18-billion-last-year-to-cyberscams-is-washington-doing-enough-to-help-them-get-it-back-/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/31/americans-lost-nearly-18-billion-last-year-to-cyberscams-is-washington-doing-enough-to-help-them-get-it-back-/</guid>
             <pubDate>Sat, 31 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
