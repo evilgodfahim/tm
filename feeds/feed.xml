@@ -4,10 +4,46 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 09:03:31 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 20:29:02 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 09:03:31 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 20:29:02 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Democrats Vow to Rein In Trump on Cuba. Their Options Are Limited]]></title>
+            <description><![CDATA[Democrats may target the military budget, after Trump ignored resolutions intended to restrict him on Iran.]]></description>
+            <link>https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/</guid>
+            <dc:creator><![CDATA[Philip Wang]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Trump Seeks to Justify U.S. Strikes on Cuba, Warning Against Retaliation]]></title>
+            <link>https://time.com/article/2026/12/28/us-cuba-strike-attack-trump/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/28/us-cuba-strike-attack-trump/</guid>
+            <dc:creator><![CDATA[Chantelle Lee]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Leadership in the Intelligent Age is Evolving]]></title>
+            <link>https://time.com/article/2026/12/28/leadership-in-the-intelligent-age-is-evolving/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/28/leadership-in-the-intelligent-age-is-evolving/</guid>
+            <dc:creator><![CDATA[Klaus Schwab]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Most Anticipated Movies of 2027]]></title>
+            <link>https://time.com/article/2026/12/28/the-most-anticipated-movies-of-2027/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/28/the-most-anticipated-movies-of-2027/</guid>
+            <dc:creator><![CDATA[Ben Rosenstock]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Grading TIME’s 2026 AI Predictions]]></title>
+            <link>https://time.com/article/2026/12/28/grading-2026-ai-predictions/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/28/grading-2026-ai-predictions/</guid>
+            <dc:creator><![CDATA[Andrew R. Chow]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[The 45 Most Anticipated TV Shows of 2027]]></title>
             <link>https://time.com/article/2026/12/27/the-most-anticipated-tv-shows-of-2027/</link>
@@ -79,6 +115,7 @@
             <title><![CDATA[What Your Gifts Say About You]]></title>
             <link>https://time.com/article/2026/12/24/what-your-gifts-say-about-you/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/24/what-your-gifts-say-about-you/</guid>
+            <dc:creator><![CDATA[Carey Morewedge]]></dc:creator>
             <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -93,6 +130,13 @@
             <link>https://time.com/article/2026/12/24/admiral-ceo-what-to-do-now-cyber-threats/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/24/admiral-ceo-what-to-do-now-cyber-threats/</guid>
             <dc:creator><![CDATA[Marc Benioff and Admiral Samuel J. Paparo]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Christmas in Kyiv]]></title>
+            <link>https://time.com/article/2026/12/24/christmas-kyiv-ukraine-russia-war-putin/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/24/christmas-kyiv-ukraine-russia-war-putin/</guid>
+            <dc:creator><![CDATA[Kristina Berdynskykh]]></dc:creator>
             <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3296,48 +3340,6 @@
             <link>https://time.com/article/2026/11/02/trump-2026-midterm-elections/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/02/trump-2026-midterm-elections/</guid>
             <pubDate>Mon, 02 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Buttigieg and Warnock Became Democrats' Midterm MVPs]]></title>
-            <link>https://time.com/article/2026/11/02/how-pete-buttigieg-and-rafael-warnock-became-democrats-midterm-mvps/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/02/how-pete-buttigieg-and-rafael-warnock-became-democrats-midterm-mvps/</guid>
-            <dc:creator><![CDATA[Philip Elliott]]></dc:creator>
-            <pubDate>Mon, 02 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Adam Hamilton Becomes First Democrat Elected to the Senate in Kansas in Almost 100 Years]]></title>
-            <link>https://time.com/article/2026/11/02/kansas-senate-2026-midterm-elections-adam-hamilton-roger-mashall/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/02/kansas-senate-2026-midterm-elections-adam-hamilton-roger-mashall/</guid>
-            <pubDate>Mon, 02 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump Officials Are Hitting the Campaign Trail. Are They Allowed To?]]></title>
-            <description><![CDATA[Legal experts and advocacy groups contend that in seeking to boost Republicans ahead of the midterms, members of the Administration have violated a decades-old law.]]></description>
-            <link>https://time.com/article/2026/11/01/trump-administration-officials-midterm-elections-hatch-act/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/01/trump-administration-officials-midterm-elections-hatch-act/</guid>
-            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
-            <pubDate>Sun, 01 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why Doctors Are Last to Know What’s in the Drug Supply]]></title>
-            <link>https://time.com/article/2026/11/01/why-doctors-are-last-to-know-what-s-in-the-drug-supply/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/01/why-doctors-are-last-to-know-what-s-in-the-drug-supply/</guid>
-            <dc:creator><![CDATA[Dr. Shravani Durbhakula]]></dc:creator>
-            <pubDate>Sun, 01 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The True Story Behind 'Everest: The Other Side']]></title>
-            <link>https://time.com/article/2026/10/31/everest-the-other-side-documentary/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/31/everest-the-other-side-documentary/</guid>
-            <dc:creator><![CDATA[Barry Levitt]]></dc:creator>
-            <pubDate>Sat, 31 Oct 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Review: The Mosquito Bowl]]></title>
-            <link>https://time.com/article/2026/10/31/the-mosquito-bowl-review/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/10/31/the-mosquito-bowl-review/</guid>
-            <dc:creator><![CDATA[Stephanie Zacharek]]></dc:creator>
-            <pubDate>Sat, 31 Oct 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
