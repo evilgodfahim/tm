@@ -4,10 +4,44 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 08:50:15 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 16:42:27 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 30 Dec 2026 08:50:15 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 16:42:27 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[11 News Moments That Shaped 2026]]></title>
+            <description><![CDATA[Here’s a look back at some of the news events that have defined this year, and whose ripple effects may continue to be felt long afterward.]]></description>
+            <link>https://time.com/article/2026/12/30/2026-news-moments-defining/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/30/2026-news-moments-defining/</guid>
+            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Was the U.S. Strike on Cuba Legal? Here’s What Experts Say]]></title>
+            <link>https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law/</guid>
+            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[5 Predictions for AI in 2027]]></title>
+            <link>https://time.com/article/2026/12/30/ai-predictions-2027/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/30/ai-predictions-2027/</guid>
+            <dc:creator><![CDATA[by]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Paid Early Access to Trump’s Truth Social Posts Likely Violates Constitution, Rules Judge]]></title>
+            <link>https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/</guid>
+            <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence]]></title>
+            <link>https://time.com/article/2026/12/30/israel-benjamin-netanyahu-gadi-eisenkot-prime-minister-residence/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/30/israel-benjamin-netanyahu-gadi-eisenkot-prime-minister-residence/</guid>
+            <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[The Memes That Shaped Political Movements Across Asia in 2026]]></title>
             <description><![CDATA[From cockroaches in India to cat ears in Thailand, here are the most memorable memes and symbols that were at the center of protests and political movements across Asia this year.]]></description>
@@ -18,10 +52,8 @@
         </item>
         <item>
             <title><![CDATA[Democrats Set Blockbuster Hearing With Top AI CEOs]]></title>
-            <description><![CDATA[Five of the world's richest men will testify on Feb. 9 as Congress considers regulating the technology from multiple directions]]></description>
             <link>https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/</guid>
-            <dc:creator><![CDATA[Philip Wang]]></dc:creator>
             <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -48,7 +80,6 @@
             <title><![CDATA[The 36 Most Anticipated Books of 2027]]></title>
             <link>https://time.com/article/2026/12/29/most-anticipated-books-2027/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/29/most-anticipated-books-2027/</guid>
-            <dc:creator><![CDATA[Hamilton Cain]]></dc:creator>
             <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -89,12 +120,14 @@
             <title><![CDATA[The Most Anticipated Movies of 2027]]></title>
             <link>https://time.com/article/2026/12/28/the-most-anticipated-movies-of-2027/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/28/the-most-anticipated-movies-of-2027/</guid>
+            <dc:creator><![CDATA[Ben Rosenstock]]></dc:creator>
             <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Grading TIME’s 2026 AI Predictions]]></title>
             <link>https://time.com/article/2026/12/28/grading-2026-ai-predictions/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/28/grading-2026-ai-predictions/</guid>
+            <dc:creator><![CDATA[Andrew R. Chow]]></dc:creator>
             <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -157,6 +190,7 @@
             <title><![CDATA['Harry Potter' Series Director Answers Our Questions]]></title>
             <link>https://time.com/article/2026/12/25/mark-mylod-harry-potter-tv-show-interview-jk-rowling/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/25/mark-mylod-harry-potter-tv-show-interview-jk-rowling/</guid>
+            <dc:creator><![CDATA[Eliana Dockterman]]></dc:creator>
             <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3310,40 +3344,6 @@
             <title><![CDATA[12 House Races That Forecasters See Going Different Ways]]></title>
             <link>https://time.com/article/2026/11/03/us-election-midterms-forecasters-analysis-house-race-ratings/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/03/us-election-midterms-forecasters-analysis-house-race-ratings/</guid>
-            <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[This Simple Rule Can Keep AI From Doing All Your Thinking]]></title>
-            <link>https://time.com/article/2026/11/03/brainstorm-ideas-before-asking-ai/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/03/brainstorm-ideas-before-asking-ai/</guid>
-            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[E-Bike and E-Scooter Accidents Are Skyrocketing Among Children]]></title>
-            <link>https://time.com/article/2026/11/03/e-bike-e-scooter-accidents-skyrocketing-among-children/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/03/e-bike-e-scooter-accidents-skyrocketing-among-children/</guid>
-            <dc:creator><![CDATA[Veronique Greenwood]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA['Godzilla Minus Zero' Is a Response to 'Oppenheimer']]></title>
-            <link>https://time.com/article/2026/11/03/godzilla-minus-zero-Takashi-Yamazaki-interview/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/03/godzilla-minus-zero-Takashi-Yamazaki-interview/</guid>
-            <dc:creator><![CDATA[James Grebey]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Live Updates: Mississippi and Alaska Senate Races Remain Too Close to Call]]></title>
-            <link>https://time.com/article/2026/11/03/midterm-elections-2026-key-races-live-results-polls-latest-news-updates/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/03/midterm-elections-2026-key-races-live-results-polls-latest-news-updates/</guid>
-            <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[When Will We Know the Results of the Midterm Elections?]]></title>
-            <link>https://time.com/article/2026/11/03/2026-midterm-elections-polls-close-results-when/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/03/2026-midterm-elections-polls-close-results-when/</guid>
-            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
             <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
