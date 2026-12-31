@@ -4,15 +4,14 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 31 Dec 2026 11:46:12 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 19:16:08 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 31 Dec 2026 11:46:12 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 19:16:08 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[China Made Microdramas Popular. Now It Wants to Rein Them In]]></title>
             <link>https://time.com/article/2026/12/31/china-microdrama-boom-ai-regulation-addiction/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/31/china-microdrama-boom-ai-regulation-addiction/</guid>
-            <dc:creator><![CDATA[Chad de Guzman]]></dc:creator>
             <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -22,11 +21,31 @@
             <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory]]></title>
+            <description><![CDATA[Cuban President Miguel Díaz-Canel dismissed pressure from Washington for change.]]></description>
+            <link>https://time.com/article/2026/12/31/surrender-never-cuban-president-us-embassy-havana-warning/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/31/surrender-never-cuban-president-us-embassy-havana-warning/</guid>
+            <dc:creator><![CDATA[Callum Sutherland]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why 2027 Is a Pivotal Election Year for Europe]]></title>
+            <link>https://time.com/article/2026/12/31/why-2027-is-a-pivotal-election-year-for-europe/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/31/why-2027-is-a-pivotal-election-year-for-europe/</guid>
+            <dc:creator><![CDATA[Tiago Ventura]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What to Know About the New Medicaid Work Requirements]]></title>
+            <link>https://time.com/article/2026/12/31/medicaid-work-requirements-big-beautiful-bill/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/31/medicaid-work-requirements-big-beautiful-bill/</guid>
+            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[11 News Moments That Shaped 2026]]></title>
-            <description><![CDATA[Here’s a look back at some of the news events that have defined this year, and whose ripple effects may continue to be felt long afterward.]]></description>
             <link>https://time.com/article/2026/12/30/2026-news-moments-defining/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/30/2026-news-moments-defining/</guid>
-            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
             <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -39,7 +58,6 @@
             <title><![CDATA[5 Predictions for AI in 2027]]></title>
             <link>https://time.com/article/2026/12/30/ai-predictions-2027/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/30/ai-predictions-2027/</guid>
-            <dc:creator><![CDATA[by]]></dc:creator>
             <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -93,6 +111,7 @@
             <title><![CDATA[The 36 Most Anticipated Books of 2027]]></title>
             <link>https://time.com/article/2026/12/29/most-anticipated-books-2027/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/29/most-anticipated-books-2027/</guid>
+            <dc:creator><![CDATA[Hamilton Cain]]></dc:creator>
             <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3325,26 +3344,6 @@
             <guid isPermaLink="true">https://time.com/article/2026/11/04/texas-midterms-showed-that-latino-voters-are-still-looking-for-a-political-home/</guid>
             <dc:creator><![CDATA[Lisa García Bedolla]]></dc:creator>
             <pubDate>Wed, 04 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What We Lost When Errands Went Online]]></title>
-            <link>https://time.com/article/2026/11/04/what-we-lost-when-errands-went-online/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/04/what-we-lost-when-errands-went-online/</guid>
-            <dc:creator><![CDATA[Gabe Bullard]]></dc:creator>
-            <pubDate>Wed, 04 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump Blames Republicans After Crushing Election Defeats]]></title>
-            <link>https://time.com/article/2026/11/03/what-is-trump-planning-to-do-on-election-day-midterm/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/03/what-is-trump-planning-to-do-on-election-day-midterm/</guid>
-            <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why Almost Every Corporate AI Transformation Fails]]></title>
-            <link>https://time.com/article/2026/11/03/why-almost-every-corporate-ai-transformation-fails/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/03/why-almost-every-corporate-ai-transformation-fails/</guid>
-            <dc:creator><![CDATA[Kai-Fu Lee]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
