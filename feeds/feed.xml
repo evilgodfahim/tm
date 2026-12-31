@@ -4,10 +4,23 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 31 Dec 2026 03:16:16 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 11:46:12 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 31 Dec 2026 03:16:16 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 11:46:12 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[China Made Microdramas Popular. Now It Wants to Rein Them In]]></title>
+            <link>https://time.com/article/2026/12/31/china-microdrama-boom-ai-regulation-addiction/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/31/china-microdrama-boom-ai-regulation-addiction/</guid>
+            <dc:creator><![CDATA[Chad de Guzman]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What’s Behind China’s Growing Pet Economy]]></title>
+            <link>https://time.com/article/2026/12/31/china-pet-economy-dogs-cats-ai-companions/</link>
+            <guid isPermaLink="true">https://time.com/article/2026/12/31/china-pet-economy-dogs-cats-ai-companions/</guid>
+            <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[11 News Moments That Shaped 2026]]></title>
             <description><![CDATA[Here’s a look back at some of the news events that have defined this year, and whose ripple effects may continue to be felt long afterward.]]></description>
@@ -20,7 +33,6 @@
             <title><![CDATA[Was the U.S. Strike on Cuba Legal? Here’s What Experts Say]]></title>
             <link>https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law/</guid>
-            <dc:creator><![CDATA[Connor Greene]]></dc:creator>
             <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -54,6 +66,7 @@
             <title><![CDATA[Democrats Set Blockbuster Hearing With Top AI CEOs]]></title>
             <link>https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/</guid>
+            <dc:creator><![CDATA[Philip Wang]]></dc:creator>
             <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3331,19 +3344,6 @@
             <link>https://time.com/article/2026/11/03/why-almost-every-corporate-ai-transformation-fails/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/03/why-almost-every-corporate-ai-transformation-fails/</guid>
             <dc:creator><![CDATA[Kai-Fu Lee]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[8 Senate Races the Forecasters Can’t Agree On]]></title>
-            <link>https://time.com/article/2026/11/03/us-election-midterms-forecasters-analysis-senate-race-ratings/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/03/us-election-midterms-forecasters-analysis-senate-race-ratings/</guid>
-            <dc:creator><![CDATA[Ruairí Arrieta-Kenna]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[12 House Races That Forecasters See Going Different Ways]]></title>
-            <link>https://time.com/article/2026/11/03/us-election-midterms-forecasters-analysis-house-race-ratings/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/03/us-election-midterms-forecasters-analysis-house-race-ratings/</guid>
             <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
