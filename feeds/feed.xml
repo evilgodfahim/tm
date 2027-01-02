@@ -4,29 +4,49 @@
         <description><![CDATA[Breaking news and analysis from TIME]]></description>
         <link>https://time.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 02 Jan 2027 11:51:28 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 17:42:47 GMT</lastBuildDate>
         <atom:link href="https://time.com/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 02 Jan 2027 11:51:28 GMT</pubDate>
+        <pubDate>Sat, 02 Jan 2027 17:42:47 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[3 Problems Immigration Advocates Hope the Next Congress Can Fix]]></title>
+            <link>https://time.com/article/2027/01/02/3-problems-immigration-advocates-hope-the-next-congress-can-fix/</link>
+            <guid isPermaLink="true">https://time.com/article/2027/01/02/3-problems-immigration-advocates-hope-the-next-congress-can-fix/</guid>
+            <dc:creator><![CDATA[Philip Wang]]></dc:creator>
+            <pubDate>Sat, 02 Jan 2027 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What the New Democratic Congress Means for Climate Action]]></title>
+            <link>https://time.com/article/2027/01/02/new-congress-democrats-climate-clean-energy/</link>
+            <guid isPermaLink="true">https://time.com/article/2027/01/02/new-congress-democrats-climate-clean-energy/</guid>
+            <pubDate>Sat, 02 Jan 2027 12:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[11 Rules You Can Break in 2027]]></title>
             <link>https://time.com/article/2027/01/01/rules-youre-allowed-to-break-this-year-therapists/</link>
             <guid isPermaLink="true">https://time.com/article/2027/01/01/rules-youre-allowed-to-break-this-year-therapists/</guid>
-            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
             <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Southern California Faces Dangerous Flooding as Powerful Storm Hits]]></title>
-            <description><![CDATA[Heavy rain forces evacuations and disrupts New Year’s celebrations across the region.]]></description>
             <link>https://time.com/article/2027/01/01/southern-california-faces-dangerous-flooding-as-powerful-storm-hits/</link>
             <guid isPermaLink="true">https://time.com/article/2027/01/01/southern-california-faces-dangerous-flooding-as-powerful-storm-hits/</guid>
             <dc:creator><![CDATA[Simmone Shah]]></dc:creator>
             <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Meet the Influencers Behind the Solo Living Movement]]></title>
+            <description><![CDATA[The internet has dubbed them “loneliness influencers.” And their content has sparked both appreciation and concern.]]></description>
+            <link>https://time.com/article/2027/01/01/loneliness-influencers-solo-living-videos/</link>
+            <guid isPermaLink="true">https://time.com/article/2027/01/01/loneliness-influencers-solo-living-videos/</guid>
+            <dc:creator><![CDATA[Chantelle Lee]]></dc:creator>
+            <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[China Made Microdramas Popular. Now It Wants to Rein Them In]]></title>
             <link>https://time.com/article/2026/12/31/china-microdrama-boom-ai-regulation-addiction/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/31/china-microdrama-boom-ai-regulation-addiction/</guid>
+            <dc:creator><![CDATA[Chad de Guzman]]></dc:creator>
             <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -69,6 +89,7 @@
         </item>
         <item>
             <title><![CDATA[5 Predictions for AI in 2027]]></title>
+            <description><![CDATA[TIME's technology reporters share their predictions for the forces that could reshape AI in 2027.]]></description>
             <link>https://time.com/article/2026/12/30/ai-predictions-2027/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/30/ai-predictions-2027/</guid>
             <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
@@ -124,7 +145,6 @@
             <title><![CDATA[The 36 Most Anticipated Books of 2027]]></title>
             <link>https://time.com/article/2026/12/29/most-anticipated-books-2027/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/29/most-anticipated-books-2027/</guid>
-            <dc:creator><![CDATA[Hamilton Cain]]></dc:creator>
             <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -165,7 +185,6 @@
             <title><![CDATA[The Most Anticipated Movies of 2027]]></title>
             <link>https://time.com/article/2026/12/28/the-most-anticipated-movies-of-2027/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/28/the-most-anticipated-movies-of-2027/</guid>
-            <dc:creator><![CDATA[Ben Rosenstock]]></dc:creator>
             <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -179,7 +198,6 @@
             <title><![CDATA[The 45 Most Anticipated TV Shows of 2027]]></title>
             <link>https://time.com/article/2026/12/27/the-most-anticipated-tv-shows-of-2027/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/27/the-most-anticipated-tv-shows-of-2027/</guid>
-            <dc:creator><![CDATA[Barry Levitt]]></dc:creator>
             <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -536,7 +554,6 @@
             <title><![CDATA[The Forces Shaping Climate Action in 2027]]></title>
             <link>https://time.com/article/2026/12/18/climate-trends-to-watch-2027/</link>
             <guid isPermaLink="true">https://time.com/article/2026/12/18/climate-trends-to-watch-2027/</guid>
-            <dc:creator><![CDATA[Justin Worland]]></dc:creator>
             <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3322,26 +3339,6 @@
             <description><![CDATA[In a memo obtained by TIME, top Democratic Party strategists say voters of color swinging back to Democrats proved pivotal in many races,]]></description>
             <link>https://time.com/article/2026/11/04/exclusive-democrats-memo-voters-of-color-blue-tsunami/</link>
             <guid isPermaLink="true">https://time.com/article/2026/11/04/exclusive-democrats-memo-voters-of-color-blue-tsunami/</guid>
-            <pubDate>Wed, 04 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[From Health and Science to Elected Office]]></title>
-            <link>https://time.com/article/2026/11/04/doctors-scientists-won-2026-midterm-elections/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/04/doctors-scientists-won-2026-midterm-elections/</guid>
-            <dc:creator><![CDATA[Angela Haupt]]></dc:creator>
-            <pubDate>Wed, 04 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What Democrats’ Midterm Gains Reveal About Trump’s Voter Coalition]]></title>
-            <link>https://time.com/article/2026/11/04/what-democrats-midterm-gains-reveal-about-trump-s-voter-coalition/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/04/what-democrats-midterm-gains-reveal-about-trump-s-voter-coalition/</guid>
-            <pubDate>Wed, 04 Nov 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What the Democratic Blue Wave Will Mean For Climate Action]]></title>
-            <link>https://time.com/article/2026/11/04/democrats-midterms-win-climate-action/</link>
-            <guid isPermaLink="true">https://time.com/article/2026/11/04/democrats-midterms-win-climate-action/</guid>
-            <dc:creator><![CDATA[Simmone Shah]]></dc:creator>
             <pubDate>Wed, 04 Nov 2026 12:00:00 GMT</pubDate>
         </item>
     </channel>
